@@ -27,20 +27,21 @@ Golden Hour computes a modelled drive time from every road junction in Hyderabad
 ## How it works
 
 ```
-OpenStreetMap ──fetch──▶ roads + hospitals (study area + 5 km ring)
-                │
-             prepare ──▶ compact arrays: 231,919 nodes, 601,709 directed edges, travel time per edge
-                │
-          hospitals ──▶ reviewed list: 1,090 OSM features → 68 included → 57 sites (campuses merged)
-                │
-              solve ──▶ multi-source Dijkstra → time from every node to its nearest hospital
-                │       greedy search → the one new site that rescues the most nodes
-                │
-             export ──▶ typed arrays + manifest (one line segment per street piece, arrival time per vertex)
-                │
-           renderer ──▶ Three.js: a shader lights each street when the clock passes its arrival time
-                │
-             record ──▶ the scripted film, rendered frame by frame into ffmpeg
+OpenStreetMap
+   │ fetch      roads + hospitals (study area + 5 km ring)
+   ▼
+   │ prepare    compact arrays: 231,919 nodes, 601,709 edges, time per edge
+   ▼
+   │ hospitals  reviewed list: 1,090 OSM features → 68 included → 57 sites
+   ▼
+   │ solve      multi-source Dijkstra: time from every node to nearest hospital
+   │            greedy search: the one new site that rescues the most nodes
+   ▼
+   │ export     typed arrays + manifest (arrival time per street vertex)
+   ▼
+   │ renderer   Three.js shader lights each street as the clock passes it
+   ▼
+   │ record     scripted film, rendered frame by frame into ffmpeg
 ```
 
 ### The algorithms
