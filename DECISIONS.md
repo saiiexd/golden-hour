@@ -1,6 +1,6 @@
 # Decisions
 
-**D1. City: Hyderabad.** (23 Dec 2026) Chosen over Jalandhar and Chandigarh after a coverage check on all three. It has 138k road nodes, and 9 to 10% of nodes are more than 10 min from a public or emergency hospital.
+**D1. City: Hyderabad.** (23 Dec 2026) Chosen over Jalandhar and Chandigarh after a coverage check on all three. The exploratory check (city boundary only, unreviewed hospital list) put 9 to 10% of road nodes beyond 10 min. The final figure, with the 5 km buffer and the reviewed list, is 4.2% (README, Results).
 
 **D2. Hospital definition: public general hospitals plus `emergency=yes`, minus specialist places.** These are the hospitals likely to treat any emergency.
 - The list lives in `hospitals/<slug>.csv` with a reason for every row, so it can be reviewed and argued about. It is not a hidden regex.
@@ -10,7 +10,7 @@
 
 **D4. Study area plus a 5 km buffer.** Roads and hospitals are fetched beyond the boundary, so edge areas are not falsely dark. Statistics count study-area nodes only (`node_in_study`).
 
-**D5. Greedy candidates: one per 500 m grid cell.** Candidates come from study-area nodes farther than half the threshold, taking the node nearest each cell's mean position. This keeps the greedy step at about 1,400 bounded searches, not 138k. It is approximate on purpose, and stated as such.
+**D5. Greedy candidates: one per 500 m grid cell.** Candidates come from study-area nodes farther than half the threshold, taking the node nearest each cell's mean position. This keeps the greedy step at about 1,400 bounded searches, not one per study node (139,511). It is approximate on purpose, and stated as such.
 
 **D6. Statistics count road nodes, not population.** No reliable open population grid at street level was set up yet. A population-weighted version (WorldPop) is a stretch goal.
 
@@ -19,7 +19,7 @@
 - Two-way streets are drawn once, and times are interpolated along each street so the wave moves smoothly.
 - The shader writes linear colour and OutputPass converts it to sRGB once.
 
-**D8. Generated data stays out of git.** Raw OSM downloads, processed arrays and web exports are rebuilt by the pipeline (`fetch` → `export`). OSM changes over time, so results carry their fetch date.
+**D8. Generated data stays out of git, except one demo snapshot.** Raw OSM downloads and processed arrays are rebuilt by the pipeline (`fetch` → `export`). The Hyderabad web export (`web/public/data/hyderabad/`, about 9.5 MB) is committed so the live demo and a fresh clone work without running the pipeline. OSM changes over time, so the snapshot carries its fetch date (`generated` in its manifest).
 
 **D9. Own algorithms, networkx only as a test oracle.** `algo/` is plain Python + heapq. `reference.py` (networkx) exists to check it and is never used for the published result. On Hyderabad the two give identical drive times at every node and pick the same new site.
 

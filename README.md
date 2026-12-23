@@ -9,9 +9,9 @@
 
 Golden Hour computes a modelled drive time from every road junction in Hyderabad to its nearest hospital. It runs multi-source Dijkstra on the OpenStreetMap road graph, finds the single new hospital site that brings the most streets within reach, and shows the result as waves of light spreading from each hospital along the real streets.
 
-[![Film still: one new hospital in north-east Hyderabad, with the streets it brings within reach in teal](docs/poster.png)](docs/golden-hour-hyderabad-720p.mp4)
+[![Film still: one new hospital in north-east Hyderabad, with the streets it brings within reach in teal](docs/poster.png)](https://saiiexd.github.io/golden-hour/golden-hour-hyderabad-720p.mp4)
 
-**Live demo:** https://saiiexd.github.io/golden-hour/ (interactive 3D map). **Film:** [24 s, 720p](docs/golden-hour-hyderabad-720p.mp4).
+**Live demo:** https://saiiexd.github.io/golden-hour/ (interactive 3D map). **Film:** [24 s, 720p](https://saiiexd.github.io/golden-hour/golden-hour-hyderabad-720p.mp4), or [play it live in the browser](https://saiiexd.github.io/golden-hour/?mode=film).
 
 ## At a glance
 
@@ -75,7 +75,7 @@ All three live in [`pipeline/src/goldenhour/algo/`](pipeline/src/goldenhour/algo
 | **All reachable hospitals (5 km ring included)** | **4.2%** |
 | **With one new hospital (greedy, north-east)** | **1.7%** |
 
-46 study-area nodes (0.03%) have no legal route to any hospital. They are connected to the network, but the one-way directions in the OSM data never lead them out.
+46 study-area nodes (0.03%) have no legal route to any hospital, most likely because of one-way tagging in the OSM data.
 
 ## Limitations
 
@@ -146,4 +146,4 @@ Design decisions and their reasons are in [DECISIONS.md](DECISIONS.md). The buil
 
 ## Licence
 
-The code is under the [MIT](LICENSE) licence. Road and hospital data are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the ODbL. Files derived from that data (the hospital list, the exported data snapshot, the images and the film) are available under the ODbL as well.
+The code is under the [MIT](LICENSE) licence. Road and hospital data are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the ODbL; files derived from that data are under the ODbL as well (see [DATA_LICENSE.md](DATA_LICENSE.md)).

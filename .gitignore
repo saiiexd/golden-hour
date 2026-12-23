@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# data (regenerate with the pipeline)
+# data (regenerate with the pipeline); the Hyderabad web export is kept as the demo snapshot
 pipeline/data/
 web/public/data/*
 !web/public/data/hyderabad/
