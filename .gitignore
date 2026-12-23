@@ -6,7 +6,8 @@ __pycache__/
 
 # data (regenerate with the pipeline)
 pipeline/data/
-web/public/data/
+web/public/data/*
+!web/public/data/hyderabad/
 
 # web
 web/node_modules/

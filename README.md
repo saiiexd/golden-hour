@@ -1,83 +1,149 @@
 # Golden Hour
 
-Which parts of Hyderabad cannot reach a hospital within 10 minutes by road?
+**Which parts of Hyderabad cannot reach a hospital within 10 minutes by road?**
 
-The pipeline computes a modelled drive time from every road junction to the nearest hospital. It uses multi-source Dijkstra on the OpenStreetMap road graph. A Three.js page then shows the answer as waves of light spreading from each hospital along real streets. Finally, the page adds the one new hospital that shrinks the gap the most.
+[![tests](https://github.com/saiiexd/golden-hour/actions/workflows/tests.yml/badge.svg)](https://github.com/saiiexd/golden-hour/actions/workflows/tests.yml)
+[![demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-f5b03b)](https://saiiexd.github.io/golden-hour/)
+[![code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![data: ODbL](https://img.shields.io/badge/data-ODbL%20%C2%A9%20OpenStreetMap-7ebc6f)](https://www.openstreetmap.org/copyright)
 
-> Modelled free-flow drive time to the nearest public or emergency hospital. OSM road speeds in India are mostly imputed; real times with traffic are longer.
+Golden Hour computes a modelled drive time from every road junction in Hyderabad to its nearest hospital. It runs multi-source Dijkstra on the OpenStreetMap road graph, finds the single new hospital site that brings the most streets within reach, and shows the result as waves of light spreading from each hospital along the real streets.
 
-[![One new hospital in north-east Hyderabad: rescued streets in teal](docs/poster.png)](docs/golden-hour-hyderabad-720p.mp4)
+[![Film still: one new hospital in north-east Hyderabad, with the streets it brings within reach in teal](docs/poster.png)](docs/golden-hour-hyderabad-720p.mp4)
 
-*Click for the 24 s film (720p). Crimson: streets more than 10 min from a hospital. Teal: streets one new hospital brings within reach.*
+**Live demo:** https://saiiexd.github.io/golden-hour/ (interactive 3D map). **Film:** [24 s, 720p](docs/golden-hour-hyderabad-720p.mp4).
 
-## Result (Hyderabad, 23 Dec 2026)
+## At a glance
 
-- **Today:** 4.2% of the road network inside the city boundary is more than 10 minutes from the nearest public or emergency hospital (57 hospital sites).
-- **With one new hospital:** placed by a greedy search in the north-east, it rescues 3,427 road junctions and cuts that share to 1.7%.
-- **Method:**
-  - Hospitals within 5 km outside the boundary count, so edge areas are not falsely dark.
-  - Drive times come from the project's own heapq Dijkstra, and they match networkx exactly.
-  - The hospital list is desk-reviewed (`pipeline/hospitals/hyderabad.csv`).
-  - Times are free-flow, with no traffic.
+- **4.2%** of Hyderabad's road network is more than 10 minutes from the nearest public or emergency hospital.
+- **One new hospital**, placed by a greedy search in the north-east, brings 3,427 more junctions within 10 minutes and cuts that share to **1.7%**.
+- **Real data at city scale:** 231,919 road junctions and 601,709 road links from OpenStreetMap, plus 57 hospital sites from a reviewed list.
+- **Fast:** one search over the whole city takes 0.6 s in plain Python with `heapq`. The greedy search tests 1,350 candidate sites in 18 s.
+- **Verified:** on the real city, the project's own Dijkstra gives exactly the same drive times as networkx at every junction, and picks the same new site.
+- **A boundary error, caught and fixed:** the first run ignored hospitals just outside the city limit and reported 8.8%, about twice the corrected figure. Hospitals in a 5 km ring outside the boundary now count.
 
-![At 10 minutes: crimson streets are still out of reach](docs/gaps.png)
+> All times are **modelled free-flow drive times** to the nearest public or emergency hospital. OpenStreetMap road speeds in India are mostly estimated from road type, and traffic is not modelled, so real times are longer. Read the numbers as a comparison between areas, not as ambulance response times.
 
-The full-quality film (1080p) is rendered locally with `npm run record` into `out/` (not tracked: it is over GitHub's file size limit).
-
-## Layout
+## How it works
 
 ```
-pipeline/                 Python 3.12, uv
-  src/goldenhour/
-    algo/                 the project's algorithms (adjacency list, heapq Dijkstra, greedy)
-    fetch.py              OSM download (roads + hospitals, buffered)
-    prepare.py            GraphML -> compact arrays (data/processed/*.npz)
-    hospitals.py          reviewed hospital list (hospitals/<slug>.csv)
-    reference.py          networkx versions of the algo/ contracts
-    solve.py              drive times + greedy new site
-    export.py             typed arrays + manifest for the web
-  tests/base/             scaffold tests (always green)
-  tests/algo/             algorithm tests: hand-worked cases + networkx comparisons
-  hospitals/              the reviewed hospital lists (tracked)
-  data/                   raw, processed, cache (not tracked)
-web/                      Vite + three.js 0.188.0
-  src/main.js             scene, camera, bloom, HUD, playback
-  src/roads.js            road and hospital shaders
-  src/film.js             the scripted 24 s film (pure function of time)
-  scripts/record.mjs      frame-by-frame capture -> ffmpeg
-  public/data/<slug>/     exported city (not tracked)
+OpenStreetMap ──fetch──▶ roads + hospitals (study area + 5 km ring)
+                │
+             prepare ──▶ compact arrays: 231,919 nodes, 601,709 directed edges, travel time per edge
+                │
+          hospitals ──▶ reviewed list: 1,090 OSM features → 68 included → 57 sites (campuses merged)
+                │
+              solve ──▶ multi-source Dijkstra → time from every node to its nearest hospital
+                │       greedy search → the one new site that rescues the most nodes
+                │
+             export ──▶ typed arrays + manifest (one line segment per street piece, arrival time per vertex)
+                │
+           renderer ──▶ Three.js: a shader lights each street when the clock passes its arrival time
+                │
+             record ──▶ the scripted film, rendered frame by frame into ffmpeg
 ```
 
-## Run
+### The algorithms
 
-All commands start in `pipeline/` unless they say `web/`.
+All three live in [`pipeline/src/goldenhour/algo/`](pipeline/src/goldenhour/algo/). They are plain Python plus `heapq`, with no graph library.
+
+- **Multi-source Dijkstra on the reversed graph.**
+  - Every hospital goes into one priority queue at distance 0. A single search then gives each node its distance to the *nearest* hospital. This equals running one search per hospital and taking the minimum, but costs as much as one search: O((V + E) log V).
+  - The question is the time *to* a hospital, so the search runs over reversed edges. This keeps one-way streets correct.
+- **Bounded Dijkstra.** It searches from one candidate site and stops as soon as the next-closest node is beyond 10 minutes, so it only explores the area that matters.
+- **Greedy new site.**
+  - Candidates are one road node per 500 m grid cell, taken from areas more than 5 minutes from any hospital (1,350 for Hyderabad).
+  - Each candidate scores the number of study-area nodes it would bring from beyond 10 minutes to within 10 minutes.
+  - For a single new site this is exact over the candidate set. For several sites, greedy is a heuristic, not an optimum.
+
+[`reference.py`](pipeline/src/goldenhour/reference.py) holds networkx versions of the same functions. They are used only as a test oracle. [`tests/algo`](pipeline/tests/algo/) checks hand-worked cases, then random graphs (with parallel and zero-weight edges), then the full city.
+
+### The renderer
+
+- **Drawing:** every street piece is one line segment carrying its arrival time at each vertex. Inside a street, times are interpolated from its two ends, so the wave moves smoothly along it.
+- **Animation:** one time uniform drives the whole thing, so the CPU does no work per frame.
+- **Colour:** gold means within 10 minutes. Crimson means still out of reach after 10 minutes. Teal marks the streets the new hospital brings within reach.
+- **The film:** it is a pure function of time ([`web/src/film.js`](web/src/film.js)). [`web/scripts/record.mjs`](web/scripts/record.mjs) renders it frame by frame in headless Chromium and pipes the frames to ffmpeg, so the video is smooth however slow the machine is.
+
+![At 10 minutes: gold streets are within reach, crimson streets are not](docs/gaps.png)
+
+## Results
+
+| Hyderabad (study area, 139,511 road nodes) | Share beyond 10 min |
+|---|---|
+| First run: city boundary only, no 5 km ring (earlier, unreviewed hospital list) | 8.8% |
+| **All reachable hospitals (5 km ring included)** | **4.2%** |
+| **With one new hospital (greedy, north-east)** | **1.7%** |
+
+46 study-area nodes (0.03%) have no legal route to any hospital. They are connected to the network, but the one-way directions in the OSM data never lead them out.
+
+## Limitations
+
+- **Free-flow times:** there is no traffic, and most speeds are estimated from road type. Real times are longer.
+- **Roads, not people:** shares count road nodes, not people. A population-weighted version (for example with WorldPop) would be the next step.
+- **The hospital list is a modelling choice:** public general hospitals plus hospitals tagged `emergency=yes`, minus specialist places. It was reviewed by name and tag only, not checked on the ground. Every row and the reason for its decision are in [`pipeline/hospitals/hyderabad.csv`](pipeline/hospitals/hyderabad.csv).
+- **The new site is a road node chosen by an algorithm,** not a planning recommendation. Land, cost and demand are not considered.
+
+## Quickstart
+
+You need Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 20 or newer, and ffmpeg (only for the film).
+
+Run the interactive map (the Hyderabad data snapshot is included):
+
+```sh
+cd web
+npm install
+npm run dev                  # http://localhost:5173
+```
+
+Rebuild the data from OpenStreetMap:
 
 ```sh
 cd pipeline
 uv sync --all-groups
+uv run python -m goldenhour fetch hyderabad       # download roads + hospitals (a few minutes)
+uv run python -m goldenhour prepare hyderabad     # GraphML -> compact arrays
+uv run python -m goldenhour hospitals hyderabad   # refresh the hospital list; reviewed rows are kept
+uv run python -m goldenhour solve hyderabad       # drive times + best new site (~20 s)
+uv run python -m goldenhour export hyderabad      # write web/public/data/hyderabad/
+uv run pytest -q                                  # 39 tests (one needs the downloaded data)
+```
 
-uv run python -m goldenhour fetch hyderabad        # network; only to refresh data
-uv run python -m goldenhour prepare hyderabad      # ~2-3 min (reads the 220 MB GraphML)
-uv run python -m goldenhour hospitals hyderabad    # seed/refresh the CSV, keeps reviewed rows
-uv run python -m goldenhour solve hyderabad        # own engine (~20 s); --engine reference = networkx
-uv run python -m goldenhour export hyderabad       # same --engine as solve
+Render the film (keep `npm run dev` running in another terminal):
 
-uv run pytest tests/base -q                        # scaffold
-uv run pytest tests/algo -q                        # algorithms vs networkx
-
-cd ../web
-npm install
-npm run dev                                        # http://localhost:5173
-npm run record                                     # with dev running: renders out/golden-hour-hyderabad.mp4
+```sh
+cd web
+npm run record               # -> out/golden-hour-hyderabad.mp4 (1080p, 30 fps)
 ```
 
 Page options:
-- `?t=6` freezes the time at 6 minutes.
+- `?t=6` freezes the clock at 6 minutes.
 - `?mix=1` shows the new hospital.
-- `?play=0` stops autoplay.
+- `?mode=film` plays the film; add `&play=0&ft=12` to freeze it at 12 s.
 - `?bloom=0` turns off the glow.
-- `?mode=film` plays the scripted film; add `&play=0&ft=12` to freeze it at 12 s.
 
-Plan and status: [PLAN.md](PLAN.md). The reasons behind each choice: [DECISIONS.md](DECISIONS.md).
+## Project structure
 
-Road and hospital data © OpenStreetMap contributors (ODbL).
+```
+pipeline/                       Python package `goldenhour`
+  src/goldenhour/
+    algo/                       adjacency list, multi-source + bounded Dijkstra, greedy site
+    fetch.py  prepare.py        OSM download (buffered) and conversion to arrays
+    hospitals.py                rule-seeded, reviewable hospital list
+    solve.py  export.py         run the algorithms, write renderer data
+    reference.py                networkx oracle for the tests
+  hospitals/hyderabad.csv       the reviewed hospital list
+  tests/                        hand-worked, randomised and real-city tests
+web/                            Vite + three.js
+  src/main.js  roads.js         scene, shaders, HUD, playback
+  src/film.js                   the scripted film
+  scripts/record.mjs            frame-by-frame recorder
+  public/data/hyderabad/        exported data snapshot used by the demo
+docs/                           poster, stills and the 720p film
+```
+
+Design decisions and their reasons are in [DECISIONS.md](DECISIONS.md). The build log is in [PLAN.md](PLAN.md).
+
+## Licence
+
+The code is under the [MIT](LICENSE) licence. Road and hospital data are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the ODbL. Files derived from that data (the hospital list, the exported data snapshot, the images and the film) are available under the ODbL as well.

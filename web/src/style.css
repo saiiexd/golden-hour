@@ -61,7 +61,6 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--gold); outl
 .beyond {
   margin-top: 18px; padding-top: 14px; border-top: 1px solid rgb(255 255 255 / 0.1);
   font-size: 14px; color: var(--muted); max-width: 44ch; margin-left: auto;
-  transition: opacity 0.3s;
 }
 .beyond b { display: block; font-size: 26px; font-weight: 600; color: #f0596e; margin-bottom: 2px; }
 
