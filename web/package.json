@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "record": "node scripts/record.mjs"
+    "record": "node scripts/record.mjs",
+    "score": "node scripts/score.mjs"
   },
   "dependencies": {
     "three": "0.188.0"

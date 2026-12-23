@@ -30,3 +30,6 @@
 **D11. Gap emphasis is crimson, not a colour ramp past the threshold.** Past 10 min the story is "out of reach", so those streets pulse in one colour instead of fading through more shades of orange. Interactive playback ends at 2 x the threshold.
 
 **D12. The film is rendered frame by frame.** It is a pure function of time (`web/src/film.js`). `web/scripts/record.mjs` drives headless Chromium with puppeteer-core (no browser download), seeks each frame, takes a screenshot, and pipes it to ffmpeg (H.264, CRF 16). The video is smooth however slow the renderer is, and every run gives the same frames.
+
+**D13. Soundtrack: three public-domain clips, mixed by script.** One music track (no second tonal clip, so nothing clashes in key), a heartbeat and a low boom, all CC0 from Freesound. `web/scripts/score.mjs` places them on the film's timeline and normalises to -16 LUFS, the usual level for web video. The music is the clip's own opening: it builds to a peak right at the 10-minute reveal.
+

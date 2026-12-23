@@ -11,7 +11,7 @@ Golden Hour computes a modelled drive time from every road junction in Hyderabad
 
 [![Film still: one new hospital in north-east Hyderabad, with the streets it brings within reach in teal](docs/poster.png)](https://saiiexd.github.io/golden-hour/golden-hour-hyderabad-720p.mp4)
 
-**Live demo:** https://saiiexd.github.io/golden-hour/ (interactive 3D map). **Film:** [24 s, 720p](https://saiiexd.github.io/golden-hour/golden-hour-hyderabad-720p.mp4), or [play it live in the browser](https://saiiexd.github.io/golden-hour/?mode=film).
+**Live demo:** https://saiiexd.github.io/golden-hour/ (interactive 3D map). **Film (with sound):** [24 s, 720p](https://saiiexd.github.io/golden-hour/golden-hour-hyderabad-720p.mp4), or [play it live in the browser](https://saiiexd.github.io/golden-hour/?mode=film).
 
 ## At a glance
 
@@ -65,6 +65,7 @@ All three live in [`pipeline/src/goldenhour/algo/`](pipeline/src/goldenhour/algo
 - **Animation:** one time uniform drives the whole thing, so the CPU does no work per frame.
 - **Colour:** gold means within 10 minutes. Crimson means still out of reach after 10 minutes. Teal marks the streets the new hospital brings within reach.
 - **The film:** it is a pure function of time ([`web/src/film.js`](web/src/film.js)). [`web/scripts/record.mjs`](web/scripts/record.mjs) renders it frame by frame in headless Chromium and pipes the frames to ffmpeg, so the video is smooth however slow the machine is.
+- **The soundtrack:** [`web/scripts/score.mjs`](web/scripts/score.mjs) mixes it onto the film from three public-domain clips, timed to the story. A heartbeat speeds up as the clock runs; at 10 minutes the music ducks under a low boom and the heart skips a beat; when the new hospital appears the music lifts and the heartbeat slows. Credits: [`web/audio/CREDITS.md`](web/audio/CREDITS.md).
 
 ![At 10 minutes: gold streets are within reach, crimson streets are not](docs/gaps.png)
 
@@ -87,7 +88,7 @@ All three live in [`pipeline/src/goldenhour/algo/`](pipeline/src/goldenhour/algo
 
 ## Quickstart
 
-You need Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 20 or newer, and ffmpeg (only for the film).
+You need Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 20 or newer, and ffmpeg (only for the film and its soundtrack).
 
 Run the interactive map (the Hyderabad data snapshot is included):
 
@@ -114,7 +115,8 @@ Render the film (keep `npm run dev` running in another terminal):
 
 ```sh
 cd web
-npm run record               # -> out/golden-hour-hyderabad.mp4 (1080p, 30 fps)
+npm run record               # -> out/golden-hour-hyderabad.mp4 (1080p, 30 fps, silent)
+npm run score                # add the soundtrack (-16 LUFS); safe to re-run
 ```
 
 Page options:
@@ -139,6 +141,8 @@ web/                            Vite + three.js
   src/main.js  roads.js         scene, shaders, HUD, playback
   src/film.js                   the scripted film
   scripts/record.mjs            frame-by-frame recorder
+  scripts/score.mjs             soundtrack mix (heartbeat, boom, music)
+  audio/                        public-domain (CC0) clips and their credits
   public/data/hyderabad/        exported data snapshot used by the demo
 docs/                           poster, stills and the 720p film
 ```
@@ -147,4 +151,4 @@ Design decisions and their reasons are in [DECISIONS.md](DECISIONS.md). The buil
 
 ## Licence
 
-The code is under the [MIT](LICENSE) licence. Road and hospital data are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the ODbL; files derived from that data are under the ODbL as well (see [DATA_LICENSE.md](DATA_LICENSE.md)).
+The code is under the [MIT](LICENSE) licence. Road and hospital data are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the ODbL; files derived from that data are under the ODbL as well (see [DATA_LICENSE.md](DATA_LICENSE.md)). The soundtrack clips are CC0 public domain ([credits](web/audio/CREDITS.md)).
