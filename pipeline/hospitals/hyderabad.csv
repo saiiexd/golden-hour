@@ -1,0 +1,1091 @@
+osm_type,osm_id,name,lon,lat,emergency,include,reason,reviewed
+way,1484466808,Adithya  Hospital,78.417845,17.591924,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,513439512,Ameerpet Government Hospital,78.447878,17.441714,,yes,public: 'Government' [desk review 2026-12-23: name + OSM tags only],yes
+way,253467402,Anitha Nursing Home,78.591445,17.405868,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,1985544651,Anupama Hospital,78.390326,17.485604,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,1553576934,Apollo Emergency Hospital,78.479201,17.399396,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,413292045,Apollo Hospitals,78.504703,17.439568,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,860344899,Apollo Hospitals,78.413168,17.414936,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,10993267945,Area Hospital,78.565205,17.331469,,yes,public: 'Area Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+node,11001544010,AREA HOSPITAL MALKAJGIRI,78.532120,17.450480,,yes,public: 'AREA HOSPITAL' [desk review 2026-12-23: name + OSM tags only],yes
+node,6556728347,AREA HOSPITAL PATANCHERU,78.266741,17.530158,,yes,public: 'AREA HOSPITAL' [desk review 2026-12-23: name + OSM tags only],yes
+node,6546851783,"Area Hospital, Golconda",78.402608,17.385259,,yes,public: 'Area Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+node,11936638169,"Area Hospital, Golconda",78.429398,17.397502,,yes,public: 'Area Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+node,6542441846,"Area Hospital, Nampally",78.463167,17.392256,,yes,public: 'Area Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+way,238857285,"Area Hospital, Patancheru",78.266413,17.530305,,yes,public: 'Area Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+node,4711614465,"Area Hospital, Vanasthalipuram",78.563899,17.328910,,yes,public: 'Area Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+node,13423743515,Arete Hospitals,78.374907,17.427674,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,31549640,Axon Hospital,78.442376,17.439328,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,11005951281,CHC KHAIRATABAD,78.421911,17.444813,,yes,public: 'CHC' [desk review 2026-12-23: name + OSM tags only],yes
+node,13707203217,Chetana Hospital,78.483215,17.436006,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,6536715097,Citizens Specialty Hospital,78.311311,17.470774,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,11935458418,Community Health Centre Rajendranagar,78.401804,17.320349,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,10989359035,"Community Health Centre, AMBERPET",78.517821,17.392195,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,11005968513,"Community Health Centre, AMEERPET",78.424885,17.448549,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,11936156147,"Community Health Centre, BARKAS",78.483172,17.314481,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,6543812599,"Community Health Centre, Jangammet",78.469834,17.334207,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,10969330843,"Community Health Centre, Lalapet",78.541870,17.438830,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,6846152947,"Community Health Centre, Panipura",78.446451,17.373237,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+node,11001513668,"Community Health Centre, Seethaphalmandi",78.519298,17.426535,,yes,public: 'Community Health' [desk review 2026-12-23: name + OSM tags only],yes
+way,254295845,Continental Hospitals,78.339131,17.417665,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,6549028392,"District Hospital, King Koti",78.481999,17.393224,,yes,public: 'District Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+way,630961248,ESI Hospital,78.439975,17.447637,,yes,public: 'ESI' [desk review 2026-12-23: name + OSM tags only],yes
+way,879108467,ESI Hospital,78.283932,17.506136,,yes,public: 'ESI' [desk review 2026-12-23: name + OSM tags only],yes
+way,879583475,ESI Hospital,78.447116,17.510527,,yes,public: 'ESI' [desk review 2026-12-23: name + OSM tags only],yes
+way,1392514385,ESI Hospital,78.552854,17.431949,yes,yes,public: 'ESI' [desk review 2026-12-23: name + OSM tags only],yes
+node,14494037001,ESIC Emergency,78.439065,17.447774,,yes,public: 'ESIC' [desk review 2026-12-23: name + OSM tags only],yes
+node,14494037201,ESIC Emergency,78.439065,17.447774,,yes,public: 'ESIC' [desk review 2026-12-23: name + OSM tags only],yes
+way,319567708,Gandhi Hospital,78.503452,17.423104,,yes,public: 'Gandhi Hospital' [desk review 2026-12-23: name + OSM tags only],yes
+way,357057519,Gleneagles Global Hospital,78.463144,17.405273,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,200173462,"Government Area Hospital, Kondapur",78.353012,17.463134,yes,yes,public: 'Government' [desk review 2026-12-23: name + OSM tags only],yes
+way,417241491,Government General and Chest Hospital,78.434983,17.445318,,yes,public: 'Government' [desk review 2026-12-23: name + OSM tags only],yes
+node,8759435760,"Government Hospital, Suraj Bhan",78.474542,17.353561,,yes,public: 'Government' [desk review 2026-12-23: name + OSM tags only],yes
+node,7357915007,Govt Hospital,78.429434,17.397386,,yes,public: 'Govt' [desk review 2026-12-23: name + OSM tags only],yes
+way,356248376,Govt hospital,78.533941,17.451010,,yes,public: 'Govt' [desk review 2026-12-23: name + OSM tags only],yes
+node,13597379930,Govt street Hospital,78.536748,17.332793,,yes,public: 'Govt' [desk review 2026-12-23: name + OSM tags only],yes
+way,146312947,Kamineni Hospital,78.556166,17.351637,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,1435322445,L.K. Hospitals,78.535252,17.451385,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,902925307,Lakshmi hospital,78.337404,17.490585,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,7025820786,lifespan hospitals,78.392417,17.445820,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,251804751,"Lotus Hospitals, Kukatpally",78.393124,17.491029,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,413327528,Medicover Hospitals Secunderabad,78.504594,17.440503,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,417247417,Medwin Hospital,78.471946,17.393601,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,6549215300,NAVJEEVAN HOSPITAL,78.498173,17.455580,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,237976870,Nizam's Institute Of Medical Sciences,78.451832,17.422165,yes,yes,public: 'Nizam' [desk review 2026-12-23: name + OSM tags only],yes
+relation,5330163,Nizams Institute of Medical Sciences Hospital (NIMS),78.453587,17.422631,,yes,public: 'Nizam' [desk review 2026-12-23: name + OSM tags only],yes
+way,182703660,Olive Hospital,78.427292,17.393625,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,238302531,Osmania General Hospital,78.474271,17.372955,,yes,public: 'Osmania' [desk review 2026-12-23: name + OSM tags only],yes
+way,364871053,Owaisi Hospital and Research Centre,78.506746,17.340848,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,902311398,Oxygen Hospital,78.498403,17.455698,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,356253303,Pulse hospital,78.504281,17.421667,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,8082315379,Raaj Hospital,78.483836,17.404416,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,6518192361,RBM Multi-Speciality Hospital,78.583535,17.418378,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,12669348711,Revive Multispeciality Hospital,78.449755,17.486528,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,6484770861,Sankhya Hospital,78.400075,17.487645,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,361374554,Shenoy Hospital,78.508958,17.447795,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,11821271825,Sunridge Multi-Speciality Hospital,78.421752,17.453862,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,2429955121,Yashoda Super Speciality Hospital,78.499872,17.374656,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+way,645162358,Yashoda Super Speciality Hospitals,78.456953,17.424545,yes,yes,tagged emergency=yes [desk review 2026-12-23: name + OSM tags only],yes
+node,6811749152,బిబిఆర్ సూపర్ స్పెషలిటీ హాస్పిటల్,78.457112,17.464245,yes,yes,"BBR Super Speciality Hospital (Telugu name), tagged emergency=yes [desk review 2026-12-23: name + OSM tags only]",yes
+node,1050786520,,78.477838,17.469319,,no,unnamed,no
+node,3200948976,,78.537210,17.334881,,no,unnamed,no
+node,3390837564,,78.510425,17.394046,,no,unnamed,no
+node,4366549489,,78.521976,17.437723,,no,unnamed,no
+node,4451580789,,78.448848,17.426999,,no,unnamed,no
+node,6400644686,,78.513560,17.368267,,no,unnamed,no
+node,6496903933,,78.555845,17.478230,,no,unnamed,no
+node,6561022554,,78.473802,17.356842,,no,unnamed,no
+node,6866161637,,78.388780,17.502983,,no,unnamed,no
+node,6934778614,,78.545597,17.374545,,no,unnamed,no
+node,7088862151,,78.427634,17.329083,,no,unnamed,no
+node,7244052167,,78.464096,17.410381,,no,unnamed,no
+node,7244059229,,78.474491,17.542259,,no,unnamed,no
+node,8230992868,,78.585499,17.299661,,no,unnamed,no
+node,8233048690,,78.500783,17.459187,,no,unnamed,no
+node,8233132093,,78.522100,17.437678,,no,unnamed,no
+node,8233804190,,78.494253,17.308867,,no,unnamed,no
+node,8236632956,,78.497586,17.440277,,no,unnamed,no
+node,9355590863,,78.512179,17.480149,,no,unnamed,no
+node,9391261140,,78.551765,17.427422,,no,unnamed,no
+node,9605465495,,78.446015,17.297537,,no,unnamed,no
+node,9611895277,,78.456376,17.438001,yes,no,unnamed; cannot verify [desk review 2026-12-23: name + OSM tags only],yes
+node,9903919151,,78.518234,17.428704,,no,unnamed,no
+node,10150942414,,78.354751,17.460548,,no,unnamed,no
+node,10277755873,,78.561905,17.462805,,no,unnamed,no
+node,10279481534,,78.440882,17.360719,,no,unnamed,no
+node,10817244976,,78.522483,17.362556,,no,unnamed,no
+node,10898562903,,78.540526,17.400154,,no,unnamed,no
+node,10970003770,,78.462485,17.392318,,no,unnamed,no
+node,11365536218,,78.468087,17.337349,,no,unnamed,no
+node,11489967865,,78.335946,17.545873,,no,unnamed,no
+node,12565848764,,78.474524,17.353578,,no,unnamed,no
+node,14076472616,,78.399689,17.487713,,no,unnamed,no
+way,252285892,,78.530881,17.425441,yes,no,unnamed; cannot verify [desk review 2026-12-23: name + OSM tags only],yes
+way,422917298,,78.310753,17.470723,,no,unnamed,no
+way,596480014,,78.320296,17.478750,,no,unnamed,no
+way,642171981,,78.379665,17.446794,,no,unnamed,no
+way,733458157,,78.519174,17.427337,,no,unnamed,no
+way,740696766,,78.354450,17.494446,,no,unnamed,no
+way,758967948,,78.487442,17.433370,,no,unnamed,no
+way,859679417,,78.435764,17.446123,,no,unnamed,no
+way,1455535745,,78.506528,17.341029,,no,unnamed,no
+way,1544841405,,78.392352,17.348211,,no,unnamed,no
+way,849386241,Aakar Asha Hospital,78.407871,17.489469,,no,"private, no emergency tag",no
+node,6481959033,Aarogya Hospital,78.475410,17.385114,,no,"private, no emergency tag",no
+node,6536327470,Aashritha Hospital,78.567854,17.445501,,no,"private, no emergency tag",no
+node,6481950561,Abhaya Multi Speciality Hospital,78.382584,17.500718,,no,"private, no emergency tag",no
+node,6528632311,Abinav Orthopedic Hospital,78.527857,17.370040,,no,"private, no emergency tag",no
+node,13611065402,Adithya Hospital,78.417859,17.591942,,no,"private, no emergency tag",no
+node,6811749169,Aditya Hospital,78.556607,17.513357,,no,"private, no emergency tag",no
+way,357184145,Aditya Hospital,78.481182,17.390412,,no,"private, no emergency tag",no
+node,6485458540,"Aditya Hospital, Uppal",78.575656,17.401722,,no,"private, no emergency tag",no
+node,6481937416,ADR Hospital,78.537879,17.458369,,no,"private, no emergency tag",no
+node,6549301063,ADRM HOSPITAL,78.536071,17.398498,,no,"private, no emergency tag",no
+relation,11902466,AIG HOSPITALS,78.366009,17.443190,,no,"private, no emergency tag",no
+node,6487452726,Akira Eye Surgical Annexe,78.492435,17.403485,,no,non-emergency: 'Eye',no
+node,6527832466,Akshaya Care Multi Speciality Hospital,78.511832,17.417436,,no,"private, no emergency tag",no
+node,6811749144,Al Madina General Hospital,78.468388,17.305862,,no,"private, no emergency tag",no
+node,6480048646,Al-Noor Hospital,78.417285,17.403364,,no,"private, no emergency tag",no
+node,6811749062,Alavi Hospital,78.451227,17.492517,,no,"private, no emergency tag",no
+node,6489782205,Allwin Hospital,78.459209,17.409126,,no,"private, no emergency tag",no
+node,6496972211,Alpha Super Speciality Hospital,78.478082,17.358662,,no,"private, no emergency tag",no
+node,11770993373,Amar Hospitals,78.420403,17.477157,,no,"private, no emergency tag",no
+node,6484704654,Amar Maternity Nursing Home,78.506979,17.398745,,no,specialist: 'Maternity',no
+node,6503431340,Ambaa Hospitals,78.420310,17.376355,,no,"private, no emergency tag",no
+node,1224523179,Ambicare Hospital,78.364084,17.453518,no,no,"private, no emergency tag",no
+node,6536715096,American Oncology Institute,78.310914,17.470701,yes,no,non-emergency: 'Oncology' [desk review 2026-12-23: name + OSM tags only],yes
+node,4576289992,AMMA EYE CARE HOSPITAL,78.558156,17.341231,,no,non-emergency: 'EYE',no
+node,6503660417,Ammaji Childrens Hospital,78.566541,17.400249,,no,specialist: 'Child',no
+node,6549196760,Amrita ENT Head & Neck Hospital,78.391521,17.488561,,no,specialist: 'ENT',no
+node,6497369555,Amrutha Diabetic Centre,78.453126,17.429245,,no,"private, no emergency tag",no
+node,6559309139,Amrutha Hospital For Health and Fitness,78.440622,17.391887,,no,"private, no emergency tag",no
+node,8739430485,AMVI Hospital,78.365294,17.398844,,no,"private, no emergency tag",no
+node,6549209512,ANAND EYE INSITUTE,78.542785,17.418328,,no,non-emergency: 'EYE',no
+node,6486935781,Anand Vitreo Retina Institute Pvt Ltd,78.534093,17.425542,,no,"private, no emergency tag",no
+node,6487122129,Anantha Lakshmi Kidney and Multi Specialty Hospital,78.536646,17.397465,,no,"private, no emergency tag",no
+node,8763496906,Ananya Hospital,78.412980,17.484717,,no,"private, no emergency tag",no
+node,6503755850,Anitha Nursing Home,78.323247,17.494391,,no,"private, no emergency tag",no
+node,6480023416,Ankith Multi Speciality Hospital,78.510534,17.350395,,no,"private, no emergency tag",no
+node,7243959583,Ankura Children hospital,78.341244,17.494730,,no,specialist: 'Child',no
+node,6503394122,Ankura Children's Hospital,78.552504,17.482022,,no,specialist: 'Child',no
+node,6248961986,Ankura Hospital for Women & Children,78.387207,17.472998,,no,specialist: 'Child',no
+node,6486957243,"Ankura Hospital, Boduppal",78.582900,17.402890,,no,"private, no emergency tag",no
+node,6537169461,Ankura Kodali Hospital,78.448726,17.484064,,no,"private, no emergency tag",no
+node,6261444586,Ankura Multispeciality clinic,78.387263,17.473191,,no,non-emergency: 'clinic',no
+node,2052640886,Anu Test Tube Centre,78.460206,17.421779,no,no,"private, no emergency tag",no
+node,5773420134,Anukrushna Hospitals,78.538350,17.446158,,no,"private, no emergency tag",no
+node,6532335482,Anurag Orthopedic and Multispecial Hospital,78.529985,17.368923,,no,"private, no emergency tag",no
+node,6489894585,Anusha Hospital,78.439723,17.387966,,no,"private, no emergency tag",no
+node,6531743149,Anusha Maternity and Nursing Home,78.578056,17.330984,,no,specialist: 'Maternity',no
+node,6482049740,Anvitha Hospital,78.426611,17.431126,,no,"private, no emergency tag",no
+node,5608402071,APEX HOSPITAL,78.598812,17.408074,,no,"private, no emergency tag",no
+node,6811748985,Apex Hospital,78.541484,17.342919,,no,"private, no emergency tag",no
+node,6937779552,Apollo,78.365980,17.459455,,no,"private, no emergency tag",no
+way,700248245,Apollo,78.461065,17.388266,,no,"private, no emergency tag",no
+node,665132281,Apollo Clinic,78.533336,17.429095,,no,non-emergency: 'Clinic',no
+node,6151537449,"Apollo Dental Clinic, Hitech City",78.382561,17.450384,,no,non-emergency: 'Dental',no
+way,344478708,Apollo DRDO Hospital,78.507311,17.342175,,no,"private, no emergency tag",no
+node,6559245433,Apollo Emergency Centre,78.500847,17.372248,,no,"private, no emergency tag",no
+way,331631567,Apollo Hospital,78.403165,17.494136,,no,"private, no emergency tag",no
+way,357056659,apollo pharmacy,78.521561,17.355573,,no,"private, no emergency tag",no
+node,6496916240,Apollo Spectra Hospitals,78.452471,17.437643,,no,"private, no emergency tag",no
+node,3619348034,Apoolo Clinic,78.366084,17.459932,,no,non-emergency: 'Clinic',no
+node,6479961202,Apoorva Hospital,78.436988,17.391388,,no,"private, no emergency tag",no
+node,6811749053,"Apple Diagnostic & Medical Centre, Kukatpally",78.409696,17.493087,,no,non-emergency: 'Diagnostic',no
+node,6548903087,Apple Multi Speciality Hospital,78.414307,17.398556,,no,"private, no emergency tag",no
+way,356234494,Appolo Cradle Hospital,78.417558,17.416419,,no,"private, no emergency tag",no
+node,11690468635,appolo medical shop1,78.600716,17.314745,,no,"private, no emergency tag",no
+node,6811749139,Aradhya Multi Speciality Hospital,78.427532,17.469168,,no,"private, no emergency tag",no
+node,6491348622,Aravind Nursing Home,78.496189,17.436447,,no,"private, no emergency tag",no
+node,6549320016,ARC HOSPITAL,78.567641,17.471492,,no,"private, no emergency tag",no
+node,4716995091,Archana Hospital,78.337417,17.495976,,no,"private, no emergency tag",no
+node,8747920907,Archana Hospital,78.322786,17.494022,,no,"private, no emergency tag",no
+node,6811749180,Archana Multi Speciality Hospital,78.320921,17.493498,,no,"private, no emergency tag",no
+node,6493336766,Aries Maternity Hospital,78.445518,17.392684,,no,specialist: 'Maternity',no
+node,827576106,Arogyasree Health care trust,78.393732,17.430174,,no,"private, no emergency tag",no
+node,6480099631,Aruna Hospital,78.564014,17.476070,,no,"private, no emergency tag",no
+node,6496877818,Aruna Hospital,78.554616,17.344631,,no,"private, no emergency tag",no
+node,6532261279,Aruna Hospital,78.526123,17.329513,,no,"private, no emergency tag",no
+node,6548861206,ARUNODAYA HOSPITAL,78.370941,17.525436,,no,"private, no emergency tag",no
+node,6481978987,Arvind Eye Hospital,78.437804,17.391894,,no,non-emergency: 'Eye',no
+node,6562454569,Asha Hospital,78.558066,17.483593,,no,"private, no emergency tag",no
+node,14489282755,Asha Hospital,78.407442,17.506884,,no,"private, no emergency tag",no
+way,689847043,Asha Hospital,78.434525,17.421163,,no,"private, no emergency tag",no
+node,6503723809,Ashok Kumar Hospital,78.496156,17.392053,,no,"private, no emergency tag",no
+node,6487162039,Asian E.N.T. Care Centre,78.455677,17.421615,,no,"private, no emergency tag",no
+node,2352095456,Asian Institute of Gastroenterology,78.456656,17.421137,,no,"private, no emergency tag",no
+node,4482541490,Asian Institute of Nephrology and Urology,78.453476,17.416654,,no,"private, no emergency tag",no
+node,6497362076,ASTER PRIME HOSPITALS (SRI SAINATHA MULTISPECIALITY HOSPITAL PVT.LTD.),78.446257,17.437348,,no,"private, no emergency tag",no
+way,356270074,ASVINS Specialty Cancer Hospital,78.456390,17.424961,yes,no,non-emergency: 'Cancer' [desk review 2026-12-23: name + OSM tags only],yes
+node,6269697486,Aurobindo Nethralaya,78.395825,17.491694,,no,"private, no emergency tag",no
+node,6548833978,AVANI LASER EYE HOSPITAL,78.552243,17.365866,,no,non-emergency: 'EYE',no
+node,6518297217,AVI Clinic,78.586413,17.409014,,no,non-emergency: 'Clinic',no
+node,10707719605,Avinash child hospital,78.453925,17.414616,,no,specialist: 'child',no
+node,6503655627,Avis Ankura Hospital for Women & Children,78.432401,17.411683,,no,specialist: 'Child',no
+node,6531378729,Avis Hospitals,78.417826,17.429389,,no,"private, no emergency tag",no
+node,6487288564,Aware gleneagles Global Hospital;Aware Gleneagles Global Hospital's Blood Bank,78.539913,17.345958,,no,non-emergency: 'Blood Bank',no
+node,8747916250,Aware Global Hospitals,78.553045,17.334744,,no,"private, no emergency tag",no
+node,6487200705,Ayodhya Nursing Home,78.434803,17.391338,,no,"private, no emergency tag",no
+node,3943900977,ayurvedic clinic,78.448595,17.398766,,no,non-emergency: 'ayurved',no
+node,6497391583,Azam Hospital,78.462640,17.364869,,no,"private, no emergency tag",no
+node,6549197262,B.V.K. REDDY HOSPITAL,78.517915,17.418579,,no,"private, no emergency tag",no
+node,6549431958,Baabaji Nethralaya Eye Hospital,78.396708,17.491020,,no,non-emergency: 'Eye',no
+node,6811749113,Bakoban Hospital,78.480100,17.322434,,no,"private, no emergency tag",no
+node,9728614166,balaji hospital,78.420765,17.502619,,no,"private, no emergency tag",no
+node,6503747239,Banjara 12 Hospital,78.449616,17.407546,,no,"private, no emergency tag",no
+node,6528608362,Bapuji Maternity and Nursing Home,78.546977,17.422761,,no,specialist: 'Maternity',no
+node,8759287302,Basant Sahney Hospital,78.504859,17.444462,,no,"private, no emergency tag",no
+node,6510820223,Basant Sahney Hospitals,78.503242,17.450545,,no,"private, no emergency tag",no
+way,563524286,Basavatarakam Indo American Cancer Institute And Research Centre,78.430120,17.417318,,no,non-emergency: 'Cancer',no
+node,6531706878,Bhagyalatha Hospital,78.588256,17.331248,,no,"private, no emergency tag",no
+node,8113834531,Bharati Nursing Home,78.447369,17.449262,,no,"private, no emergency tag",no
+node,7925585585,Bhaskara Hospital,78.445742,17.516440,,no,"private, no emergency tag",no
+way,356200125,Bhaskara Orthopaedic Centre,78.564869,17.469295,,no,"private, no emergency tag",no
+node,6487647064,Bhavan's Sarada Devi Hospital,78.551069,17.482517,,no,"private, no emergency tag",no
+node,6504255627,Bhavika Nursing Home,78.449212,17.440773,,no,"private, no emergency tag",no
+node,6487777184,Bhavya Hospital,78.557005,17.377156,,no,"private, no emergency tag",no
+way,265204509,BHEL Hospital,78.305278,17.496813,,no,"private, no emergency tag",no
+node,8751748313,Bhrungi Hospitals,78.560974,17.313720,,no,"private, no emergency tag",no
+node,4422254585,Blood Bank,78.413994,17.424920,,no,non-emergency: 'Blood Bank',no
+node,6503106727,Bloom Hospitals - Unit of Janapareddy Hospitals.,78.490467,17.460697,,no,"private, no emergency tag",no
+node,8759239032,Brinnova rehabilation centre,78.432519,17.410916,,no,"private, no emergency tag",no
+node,6481946699,Bristlecone Hospital,78.496160,17.392017,,no,"private, no emergency tag",no
+node,6497294673,BSR ENT & Eye Nursing Home,78.490875,17.441658,,no,non-emergency: 'Eye',no
+node,6485092469,C.C. Shroff Memorial Hospital,78.496534,17.390804,,no,"private, no emergency tag",no
+node,6548786015,CALCIUM HOSPITAL,78.384242,17.506632,,no,"private, no emergency tag",no
+node,1883475928,Care Clinic,78.448162,17.420657,no,no,non-emergency: 'Clinic',no
+way,337928613,Care Hospital,78.450402,17.412528,,no,"private, no emergency tag",no
+node,6481952537,"Care Hospital, Nampally",78.474711,17.385431,,no,"private, no emergency tag",no
+way,630869585,Care Hospitals,78.372191,17.430535,,no,"private, no emergency tag",no
+way,413311009,Care Hospitals - Secunderabad,78.497724,17.440056,,no,"private, no emergency tag",no
+node,6505322583,Care Well Hospital,78.456794,17.345288,,no,"private, no emergency tag",no
+node,3390967828,Carewell Diabetes and General Hospital,78.446946,17.511340,,no,"private, no emergency tag",no
+node,6508501597,CDR Hospitals,78.483151,17.399138,,no,"private, no emergency tag",no
+node,8763259938,Centre for DNA Fingerprinting and Diagnostics,78.557539,17.393100,,no,non-emergency: 'Diagnostic',no
+node,6496690608,Centre For Sight - New Vision Laser Centers,78.475913,17.406650,,no,"private, no emergency tag",no
+node,6471883031,Centre For Sight Superspecialty Eye Hospital,78.422562,17.424808,,no,non-emergency: 'Eye',no
+node,4419091498,Century hospital,78.444257,17.407267,,no,"private, no emergency tag",no
+node,4432377490,CENTURY SUPER SPECIALITY HOSPITAL,78.444734,17.407249,,no,"private, no emergency tag",no
+node,13181481501,CGHS Bandlaguda,78.585004,17.363751,,no,"private, no emergency tag",no
+node,6811749066,Chaitanya Hospital,78.425677,17.469442,,no,"private, no emergency tag",no
+node,6531941189,Chaithanya Multi Speciality Hospital,78.569293,17.336300,,no,"private, no emergency tag",no
+node,6489591500,Challa Eye Care Centre,78.432519,17.428187,,no,non-emergency: 'Eye',no
+node,4486660717,Challa Hospital,78.450794,17.439619,,no,"private, no emergency tag",no
+node,13673824533,Chanda Nursing homes,78.469125,17.374772,,no,"private, no emergency tag",no
+node,6531352585,Chandamama Hospital,78.551769,17.427371,,no,"private, no emergency tag",no
+node,6493547008,Chandana Hospitals,78.478591,17.459305,,no,"private, no emergency tag",no
+node,8751762404,Chavan Hospitals,78.508460,17.313853,,no,"private, no emergency tag",no
+node,9605389618,Chenna reddy hospital,78.321224,17.494058,,no,"private, no emergency tag",no
+node,13673868798,childern hospital,78.426263,17.503070,,no,specialist: 'child',no
+node,3640604684,Childrens Hospital,78.438899,17.516119,,no,specialist: 'Child',no
+node,6549366073,CITI NEURO CENTER,78.424486,17.413727,,no,"private, no emergency tag",no
+node,6495303036,Clear Vision Eye Hospital,78.484916,17.398630,,no,non-emergency: 'Eye',no
+node,6811749025,Cocoon Hospital,78.389319,17.360911,,no,"private, no emergency tag",no
+node,8760905236,Cosmo Derma,78.397017,17.490867,,no,"private, no emergency tag",no
+way,356249092,Ctomatodont Dental Care,78.534965,17.450263,yes,no,non-emergency: 'Dental' [desk review 2026-12-23: name + OSM tags only],yes
+node,6486037407,Cure Hospitals,78.478021,17.459589,,no,"private, no emergency tag",no
+node,6485868703,Curewell Hospital,78.460653,17.405921,,no,"private, no emergency tag",no
+node,3207060834,Cygnus Institute of Gastroenterology Centre,78.390105,17.497663,,no,"private, no emergency tag",no
+node,11925953631,D.K.GOVT. HOMOEO HOSPITAL,78.456235,17.384167,,no,non-emergency: 'HOMOEO',no
+node,6485066503,Dangoria Maternity and Nursing Home,78.497509,17.407779,,no,specialist: 'Maternity',no
+node,6507837294,Deccan College Of Medical Sciences,78.507233,17.340339,,no,"private, no emergency tag",no
+node,6485668057,Deepa Hospital,78.467645,17.376392,,no,"private, no emergency tag",no
+node,3166260336,Deepthi Diagnostics,78.440638,17.439007,,no,non-emergency: 'Diagnostic',no
+node,6548797464,DELTA HOSPITALS,78.557603,17.325370,,no,"private, no emergency tag",no
+node,2779844594,Dental Care,78.485277,17.410385,,no,non-emergency: 'Dental',no
+node,13436948463,Dental clinic,78.501482,17.396815,,no,non-emergency: 'Dental',no
+node,1438252866,Dental Hospital,78.531197,17.451435,yes,no,non-emergency: 'Dental' [desk review 2026-12-23: name + OSM tags only],yes
+node,6505528362,Desai Nursing Home,78.484366,17.398215,,no,"private, no emergency tag",no
+node,6494829945,Devi Maternity Home,78.512783,17.493617,,no,specialist: 'Maternity',no
+node,6530772004,Dhanunjaya Nursing Home,78.568570,17.452482,,no,"private, no emergency tag",no
+node,6505516403,Dharani Hospital,78.436729,17.383787,,no,"private, no emergency tag",no
+node,6482035085,Disha Children's Hospital,78.555116,17.352517,,no,specialist: 'Child',no
+node,6527671224,Disneys Medi-Kid Hospitals Pvt. Ltd,78.449068,17.432212,,no,"private, no emergency tag",no
+node,8748452003,DIVA Multispeciality Clinics,78.394711,17.364138,no,no,non-emergency: 'Clinic',no
+node,11005197974,"DK Govt Homoeopathic Hospital, Ramanthapur, Hyd",78.531018,17.397913,,no,non-emergency: 'Homoeo',no
+node,10790318146,Dr Agarwals Eye Hospital,78.371698,17.431017,,no,non-emergency: 'Eye',no
+node,8759630720,Dr Naveen Reddy Hospital,78.420649,17.453545,,no,"private, no emergency tag",no
+node,6846423887,DR NAVEEN REDDYS GENERAL HOSPITAL,78.420010,17.454615,,no,"private, no emergency tag",no
+node,6549298910,DR RAJASHEKAR REDDY LAPAROSCOPY HOSPITAL,78.547043,17.354285,,no,"private, no emergency tag",no
+node,6549211860,DR RAM REDDY MEMORIAL HOSPITAL,78.211681,17.545122,,no,"private, no emergency tag",no
+node,8739449727,Dr Shaivalini - Gynecologist,78.365300,17.398716,,no,"private, no emergency tag",no
+way,356234454,DR SHARATH CHANDRA,78.417210,17.430794,,no,"private, no emergency tag",no
+node,6503203211,Dr. Akbar Eye Hospital,78.443528,17.393555,,no,non-emergency: 'Eye',no
+node,6485316309,Dr. Laxman's Children Hospital,78.447270,17.516036,,no,specialist: 'Child',no
+node,6490784114,Dr. Mohan's Diabetes Specialities Centre,78.482968,17.411108,,no,"private, no emergency tag",no
+node,7244480650,Dr. Moinuddin clinic,78.435277,17.394532,,no,non-emergency: 'clinic',no
+node,6505184710,Dr. P. Siva Reddy Eye Hospital,78.484294,17.397830,,no,non-emergency: 'Eye',no
+way,417220229,Dr. Ramayya's Urology Nephrology Institute and Hospital Private Limited,78.475129,17.404796,,no,"private, no emergency tag",no
+node,8763135141,Dr. Rao's ENT Super Speciality International Hospital,78.394972,17.488124,,no,specialist: 'ENT',no
+node,6498004164,Dr. Saxena Integrative Medicine Private Ltd.,78.476577,17.405277,,no,"private, no emergency tag",no
+node,6497614668,Dr. Sreedhar's Kidney & Infertility Hospital,78.426785,17.391072,,no,non-emergency: 'fertility',no
+node,6496972191,Dr. Zaibunnisa's Imtiyaz Hospital,78.495890,17.373777,,no,"private, no emergency tag",no
+node,6485566735,Dr.Agarwal's Eye Hospital,78.450649,17.429817,,no,non-emergency: 'Eye',no
+node,6563256137,Dr.Agarwal's Eye Hospital - Dilsukhnagar,78.522492,17.369090,,no,non-emergency: 'Eye',no
+node,6561211170,Dr.Agarwal's Eye Hospital - Santhosh Nagar,78.508181,17.345513,,no,non-emergency: 'Eye',no
+node,7244398147,Dr.agarwals,78.351628,17.493937,,no,"private, no emergency tag",no
+node,6527839627,Dr.Padmaja Fertility Centre and Nursing Home,78.545245,17.415015,,no,non-emergency: 'Fertility',no
+node,6505218409,Dr.Rao's ENT Super Speciality Hospital,78.450333,17.430567,,no,specialist: 'ENT',no
+node,6496907674,Dr.Shantabai Nursing Home,78.475713,17.391374,,no,"private, no emergency tag",no
+node,6779797471,Dr.syed Ajaz hussain & Dr.syed mumtaz hussain,78.499640,17.377481,,no,"private, no emergency tag",no
+node,8909248538,Dr.Vivek's Multispeciality Dental care,78.432645,17.447234,,no,non-emergency: 'Dental',no
+node,6484735190,Dristi Netralaya Hospital,78.477329,17.469166,,no,"private, no emergency tag",no
+node,8909248529,DTC TB Unit Erragadda,78.432410,17.445215,,no,"private, no emergency tag",no
+node,6868572410,Durga prasad,78.547807,17.423463,,no,"private, no emergency tag",no
+way,238282935,Durgabai Deshmukh Hospital and Research Centre,78.510283,17.402037,,no,"private, no emergency tag",no
+node,6549141042,ENT CARE HOSPITAL,78.370612,17.495110,,no,specialist: 'ENT',no
+node,14494041801,ESIC medical college OPD,78.438408,17.448118,,no,non-emergency: 'OPD',no
+node,6496885010,Eswar Eye Hospital,78.397011,17.491726,,no,non-emergency: 'Eye',no
+node,6811749132,Eureka Hospital,78.299367,17.509869,,no,"private, no emergency tag",no
+node,6494384142,Eva Care The Every Woman's Clinic,78.442658,17.407891,,no,non-emergency: 'Clinic',no
+node,6548950430,EVYA HOSPITALS AND DIABETIC RESERACH CENTER,78.570819,17.339220,,no,"private, no emergency tag",no
+node,8763411325,Excel Hospitals,78.502208,17.507999,,no,"private, no emergency tag",no
+node,6549374700,EYE CARE HYDERABAD,78.498583,17.373982,,no,non-emergency: 'EYE',no
+way,1465001202,Eye Hospital,78.502387,17.408759,,no,non-emergency: 'Eye',no
+node,13673586497,Eye Hospital centre,78.467254,17.373130,,no,non-emergency: 'Eye',no
+node,13436972602,eyes specalist,78.490154,17.412607,,no,non-emergency: 'eyes',no
+node,8044148228,FAITH HOSIPTAL,78.494577,17.359137,,no,"private, no emergency tag",no
+node,6549133126,FATIMA HOSPITAL,78.459037,17.344836,,no,"private, no emergency tag",no
+node,6487866891,Fehmi Care Hospital,78.427295,17.437122,,no,"private, no emergency tag",no
+node,898965110,Fernandez Hospital,78.479365,17.392150,,no,"private, no emergency tag",no
+way,131503627,Fernandez Hospital,78.483063,17.398221,,no,"private, no emergency tag",no
+node,8891813172,Ferticare IVF Asist,78.432167,17.427406,,no,"private, no emergency tag",no
+node,6505593801,FMS Dental Hospital,78.480188,17.385530,,no,non-emergency: 'Dental',no
+node,6528257924,Focus Hospital,78.519589,17.347322,,no,"private, no emergency tag",no
+node,6531874857,G.B.R. Hospital,78.534678,17.369270,,no,"private, no emergency tag",no
+node,6497866894,G.M.C. Multi Speciality Dental Hospital,78.482633,17.362184,,no,non-emergency: 'Dental',no
+node,6491359724,G.N.R. Multispeciality Hospital,78.512928,17.499260,,no,"private, no emergency tag",no
+node,6530719501,Ganga Nursing Home,78.468563,17.362328,,no,"private, no emergency tag",no
+node,6505386986,Ganga Orthopaedic and Maternity Hospital,78.535881,17.371949,,no,specialist: 'Maternity',no
+node,6830806688,Gangaram Community Hall Health Sub Center,78.329685,17.494495,,no,"private, no emergency tag",no
+node,6484754716,Geeta Clinic And Maternity Home,78.496958,17.391947,,no,non-emergency: 'Clinic',no
+node,6528552348,Geeta Multispeciality Hospital,78.532029,17.370156,,no,"private, no emergency tag",no
+node,6487033522,Geetanjali Test Tube Baby Centre,78.556306,17.481300,,no,"private, no emergency tag",no
+node,6484699042,Geetha Multi Speciality Hospital,78.508245,17.447062,,no,"private, no emergency tag",no
+way,1225570310,Gemini Health Care,78.473338,17.337676,,no,"private, no emergency tag",no
+node,6549203906,GERMANTEN HOSPITALS,78.428178,17.361956,,no,"private, no emergency tag",no
+node,6490913751,Global Eye Hospital,78.401169,17.491208,,no,non-emergency: 'Eye',no
+node,13845243023,Gokul Speciality Clinics,78.388164,17.494653,,no,non-emergency: 'Clinic',no
+node,6532379590,Goodlife Hospitals,78.531420,17.369442,,no,"private, no emergency tag",no
+node,6218850786,Goodwill Kidney and Surgical Centre,78.450887,17.405702,,no,"private, no emergency tag",no
+node,6485587478,Goshamahal Hospital,78.472729,17.381852,,no,"private, no emergency tag",no
+node,8763123207,Goutam Neuro Care,78.397999,17.492813,,no,"private, no emergency tag",no
+node,2835659213,Government Ayurvedic Hospital,78.433732,17.448067,,no,non-emergency: 'Ayurved',no
+node,11934311883,"Government Ayurvedic Hospital, Erragadda, Hyderabad",78.433843,17.448709,,no,non-emergency: 'Ayurved',no
+node,11936671649,Government Chest Hospital,78.434959,17.445428,,no,specialist: 'Chest',no
+node,8759163871,"Government ENT Hospital ,Koti",78.482015,17.384523,,no,specialist: 'ENT',no
+node,9369819272,Government uphc,78.558749,17.462233,,no,non-emergency: 'uphc',no
+node,6549335308,Green Leaf Health Centre,78.409694,17.491594,,no,"private, no emergency tag",no
+way,1076262700,ground,78.540756,17.400135,,no,"private, no emergency tag",no
+node,6489576234,GSN Hospital,78.445246,17.441842,,no,"private, no emergency tag",no
+node,6512822726,Gupta Hospital,78.473135,17.366264,,no,"private, no emergency tag",no
+node,5118590649,Guru Nanak Care Hospital,78.497989,17.415398,,no,"private, no emergency tag",no
+node,6811749047,Gutta Eye Clinic,78.446139,17.432956,,no,non-emergency: 'Eye',no
+node,6494385067,Habsiguda Poly Clinic and Nursing Home,78.541202,17.417307,,no,non-emergency: 'Clinic',no
+node,6561341420,Happy Children Hospital - Chintal,78.452393,17.496399,,no,specialist: 'Child',no
+node,4693614990,Happy Children's Hospital,78.327984,17.492859,,no,specialist: 'Child',no
+node,6549349841,HAPPY HOSPITAL,78.343236,17.494757,,no,"private, no emergency tag",no
+node,1702266641,haritha hospitals,78.366058,17.469602,,no,"private, no emergency tag",no
+node,6811749084,Harsha Dental Dantam Network Dental Hospitals,78.452439,17.495804,,no,non-emergency: 'Dental',no
+node,6490089435,Harsha Hospitals,78.484531,17.520925,,no,"private, no emergency tag",no
+node,6494465425,Harsha Hospitals,78.415377,17.495311,,no,"private, no emergency tag",no
+node,6532327359,Harsha Neuro and General Hospital,78.526738,17.368167,,no,"private, no emergency tag",no
+node,6811749045,Hayatt Hospital,78.412409,17.401225,,no,"private, no emergency tag",no
+node,6531290879,Healing Touch Hospital,78.451480,17.390334,,no,"private, no emergency tag",no
+way,360984466,Healing touch hospital,78.497587,17.440280,,no,"private, no emergency tag",no
+node,6549150740,HEALIX HOSPITAL,78.346150,17.494321,,no,"private, no emergency tag",no
+node,4972310519,Health Care Clinic,78.459954,17.344860,,no,non-emergency: 'Clinic',no
+node,6811749023,Health Care General Hospital,78.433749,17.539151,,no,"private, no emergency tag",no
+node,6503794648,Health Care Hospitals,78.549283,17.345335,,no,"private, no emergency tag",no
+node,8751771666,Health Valley Hospital,78.368245,17.464418,,no,"private, no emergency tag",no
+node,3200948738,Healthcare Hospitals,78.549763,17.345698,,no,"private, no emergency tag",no
+node,6503145065,Hedge Maternity and Nursing Home,78.514752,17.370974,,no,specialist: 'Maternity',no
+node,8747950688,Hegde Hospital,78.384659,17.444623,,no,"private, no emergency tag",no
+node,6549211440,HIGH SIGHT SUPER SPECILAITY EYE HOSPITAL,78.447354,17.416033,,no,non-emergency: 'EYE',no
+node,6513085407,Himabindu Multi Speciality Hospital,78.509287,17.351268,,no,"private, no emergency tag",no
+node,5405055776,Himagiri Hospital,78.358714,17.442233,,no,"private, no emergency tag",no
+node,6549356692,HIRANYAA MULTI SPECIALITY & CHILDREN'S HOSPITAL,78.519841,17.319822,,no,specialist: 'CHILD',no
+node,8386162815,Holistic Hospital,78.397576,17.514921,,no,"private, no emergency tag",no
+node,6482108938,Homeocare International,78.479696,17.443201,,no,non-emergency: 'Homeo',no
+node,2192962541,Hope Children's Hospital,78.473881,17.406428,,no,specialist: 'Child',no
+node,3384203436,hospital,78.554258,17.352677,,no,"private, no emergency tag",no
+node,13715414722,Hospital,78.391063,17.491549,,no,"private, no emergency tag",no
+node,10277927480,hs,78.542695,17.435937,,no,"private, no emergency tag",no
+node,6549197557,Human Touch Hospital,78.418073,17.352918,,no,"private, no emergency tag",no
+node,6495031117,Hyderabad Eye Centre,78.484392,17.399564,,no,non-emergency: 'Eye',no
+node,6503081897,Hyderabad Eye Hospital,78.498974,17.394246,,no,non-emergency: 'Eye',no
+node,6485104985,Hyderabad Kidney And Laparoscopic Centre,78.500593,17.371746,,no,"private, no emergency tag",no
+way,356535696,Hyderabad Nursing Home,78.476222,17.406848,,no,"private, no emergency tag",no
+node,6510205415,Hyma Children's Hospital,78.550873,17.367627,,no,specialist: 'Child',no
+node,6811749143,IBM Hospital,78.417524,17.395735,,no,"private, no emergency tag",no
+node,6504261883,Icon Hospital,78.389928,17.485322,,no,"private, no emergency tag",no
+node,6513323438,Image Hospital,78.446680,17.431465,,no,"private, no emergency tag",no
+node,11027534563,Image Hospital,78.447347,17.431497,,no,"private, no emergency tag",no
+node,349270023,Image Hospitals,78.386075,17.444434,,no,"private, no emergency tag",no
+way,874573425,Indira Hospital,78.391250,17.265301,,no,"private, no emergency tag",no
+node,6503302425,Induss Hospitals,78.535848,17.367485,,no,"private, no emergency tag",no
+node,665132280,Innova Children's Heart Hospital,78.533452,17.429316,,no,specialist: 'Child',no
+node,11940092750,Institute of Mental Health,78.436112,17.450672,,no,non-emergency: 'Mental',no
+node,6549176002,IRIS EYE HOSPITAL,78.427342,17.369622,,no,non-emergency: 'EYE',no
+way,357444200,ITMR Speciality Diagnostics,78.449115,17.421269,,no,non-emergency: 'Diagnostic',no
+node,6506106769,J S Mahaveer Hospital,78.484905,17.448647,,no,"private, no emergency tag",no
+node,6503370083,J.J. Hospital,78.432429,17.444806,,no,"private, no emergency tag",no
+node,6811749096,J.K. Hospital,78.397972,17.493399,,no,"private, no emergency tag",no
+node,6486018651,Jaferia Hospital,78.487161,17.370373,,no,"private, no emergency tag",no
+node,4416373792,Jagadamba Hospitals,78.490461,17.411539,,no,"private, no emergency tag",no
+node,6531328860,Jain Multi Speciality Hospital,78.540556,17.501904,,no,"private, no emergency tag",no
+node,2835658220,Jaiswal Multi Speciality Hospitals,78.422493,17.451097,,no,"private, no emergency tag",no
+node,6497366546,Janani Hospital,78.530200,17.393794,,no,"private, no emergency tag",no
+node,6811749056,Janani Hospital for Women and Children,78.601772,17.489727,,no,specialist: 'Child',no
+node,12852371077,Janani infertility center,78.529910,17.394351,,no,non-emergency: 'fertility',no
+node,3598267888,Janapareddy Hospital,78.490475,17.463172,no,no,"private, no emergency tag",no
+node,6549138754,JANAPAREDDY HOSPITAL PVT LTD,78.482795,17.524611,,no,"private, no emergency tag",no
+node,6487137845,Jaya Bhushan Hospitals Pvt. Ltd,78.438652,17.394618,,no,"private, no emergency tag",no
+node,6531656648,Jaya Hospital,78.561328,17.320856,,no,"private, no emergency tag",no
+node,6567311932,Jayanti Maternity and Nursing Home,78.473470,17.389349,,no,specialist: 'Maternity',no
+node,6487901010,Jayaprada Hospital,78.513030,17.495147,,no,"private, no emergency tag",no
+node,6487508548,Jayasai Hospital For Women,78.447117,17.485059,,no,"private, no emergency tag",no
+node,6811749093,JBI Hospital,78.400702,17.409239,,no,"private, no emergency tag",no
+node,6549145505,JEEVAN HOSPITAL,78.526915,17.344755,,no,"private, no emergency tag",no
+node,6537308259,Jeevan Sai Hospitals,78.572181,17.331489,,no,"private, no emergency tag",no
+node,11736376192,JNTU Hospital,78.391066,17.491548,,no,"private, no emergency tag",no
+node,13715482751,Jntu Hospital,78.391077,17.491566,,no,"private, no emergency tag",no
+node,8763119685,K K Reddy Hospital,78.397239,17.491999,,no,"private, no emergency tag",no
+node,2715310633,K Prakash Rao (eye specialist),78.481642,17.407305,,no,non-emergency: 'eye',no
+node,6505207797,K.G.H The Family Hospital,78.509658,17.372733,,no,"private, no emergency tag",no
+node,6487508103,Kadimi Nursing Home,78.326717,17.493931,,no,"private, no emergency tag",no
+node,6513234521,Kailash Diagnostic and Rehabilitation Center,78.475217,17.385480,,no,non-emergency: 'Diagnostic',no
+node,6548854401,Kakatiya Hospital,78.367239,17.449727,,no,"private, no emergency tag",no
+node,9527080374,kamineni,78.558974,17.353290,,no,"private, no emergency tag",no
+node,6562402576,Kamineni Fertility Centre,78.479755,17.392930,,no,non-emergency: 'Fertility',no
+node,8745836201,Kamineni Hospital,78.553953,17.361432,,no,"private, no emergency tag",no
+node,6548826056,KASTURI MULTISPECIALITY HOSPITAL,78.506087,17.438927,,no,"private, no emergency tag",no
+node,6504284028,Kavya Nursing Home,78.405352,17.494147,,no,"private, no emergency tag",no
+node,6811749027,Keerthi Hospital,78.604567,17.493225,,no,"private, no emergency tag",no
+node,6490973815,Kerala Sanjeevani Ayurvedic Centre,78.457772,17.417401,,no,non-emergency: 'Ayurved',no
+way,362515707,khuteja hospitals,78.443767,17.371501,,no,"private, no emergency tag",no
+node,6485054519,Kid Care Children's Hospital,78.448892,17.484116,,no,specialist: 'Child',no
+node,6505187568,KIMS BIBI Hospital,78.500544,17.370256,,no,"private, no emergency tag",no
+node,6855228385,KIMS Cruddle,78.367807,17.465967,,no,"private, no emergency tag",no
+node,4679716389,KIMS HOSPITAL,78.367744,17.466147,,no,"private, no emergency tag",no
+way,274482470,KIMS Hospital,78.482689,17.437262,,no,"private, no emergency tag",no
+node,6484775841,Kiran Hospital,78.528248,17.345276,,no,"private, no emergency tag",no
+way,355678228,Kiran Skin Care Hospital,78.397582,17.496642,,no,"private, no emergency tag",no
+node,6496965130,Kiran Swetha Children Clinic,78.322573,17.494738,,no,non-emergency: 'Clinic',no
+node,2710949939,Kirloskar Hospital,78.475363,17.403607,,no,"private, no emergency tag",no
+node,6484965004,Kishan Rao Hospital,78.507937,17.394299,,no,"private, no emergency tag",no
+node,6484886609,Kishorechand Chordia Eye Centre,78.467302,17.372944,,no,non-emergency: 'Eye',no
+node,7244033607,konark diagonistic center,78.518739,17.368592,,no,"private, no emergency tag",no
+node,6482123599,Konark Hospitals,78.475460,17.512362,,no,"private, no emergency tag",no
+node,6485264332,Kosaraju Hospitals Private Ltd.,78.419026,17.375538,,no,"private, no emergency tag",no
+node,728848279,Krishna Children's Hospital,78.462530,17.402133,,no,specialist: 'Child',no
+node,6532342640,Krishna Hospital,78.531298,17.333476,,no,"private, no emergency tag",no
+node,6490857331,Krishna Maternity And Nursing Home,78.517051,17.428101,,no,specialist: 'Maternity',no
+node,6488483046,Krishna Multi Speciality Hospital,78.560343,17.397343,,no,"private, no emergency tag",no
+node,6511165512,Krishna Sai Multispeciality Hospital,78.528888,17.345084,,no,"private, no emergency tag",no
+node,6308345580,Krishnaveni Hospitals,78.599351,17.328667,,no,"private, no emergency tag",no
+node,6548796448,KRUTI HOSPITAL ADVANCED EYE & DENTAL CARE,78.486216,17.469289,,no,non-emergency: 'EYE',no
+node,6549219227,KS MULTISPECIALTY HOSPITAL,78.477752,17.469143,,no,"private, no emergency tag",no
+way,660771331,L V Prasad Eye Institute,78.427578,17.424754,,no,non-emergency: 'Eye',no
+node,1435322433,L.K. Diagnostic,78.535486,17.451288,yes,no,non-emergency: 'Diagnostic' [desk review 2026-12-23: name + OSM tags only],yes
+node,6485848266,L.V. Prasad Eye Institute,78.395838,17.439126,,no,non-emergency: 'Eye',no
+way,343606383,lahari dental hospital,78.388436,17.503383,,no,non-emergency: 'dental',no
+node,6531745861,Lakshmi Children's Hospital,78.530239,17.369612,,no,specialist: 'Child',no
+node,1504756065,Lakshmi Childrens Hospital,78.530189,17.368831,,no,specialist: 'Child',no
+node,6528602779,Lakshmi Health Care Hospital,78.573273,17.332083,,no,"private, no emergency tag",no
+node,6513406843,Lakshmi Maternity and Nursing Home,78.484001,17.400218,,no,specialist: 'Maternity',no
+way,356261664,Lakshmi Narayana Speciality Clinics,78.424280,17.430721,,no,non-emergency: 'Clinic',no
+node,6811749148,Lakshmi Priya Nursing,78.574145,17.402830,,no,"private, no emergency tag",no
+node,6549183267,Lakshmi Sailaja Hospiatal,78.461431,17.508434,,no,"private, no emergency tag",no
+node,6549350559,Landmark Hospital,78.388002,17.499227,,no,"private, no emergency tag",no
+node,6511251151,Lazarus Hospitals,78.463035,17.399535,,no,"private, no emergency tag",no
+node,6482129255,Leads Medical Centre,78.453724,17.425248,,no,"private, no emergency tag",no
+node,1215214084,LEAF HOSPITAL,78.367395,17.462961,,no,"private, no emergency tag",no
+node,6489843355,Leela Hospital,78.423810,17.455416,,no,"private, no emergency tag",no
+node,6548891585,LEGEND HOSPITAL,78.576292,17.336046,,no,"private, no emergency tag",no
+node,3533084115,Life Spring Hospitals,78.512070,17.428995,,no,"private, no emergency tag",no
+node,6496708723,Life Spring Maternity Hospital,78.557670,17.459459,,no,specialist: 'Maternity',no
+node,6562751438,Life Spring Maternity Hospital,78.507175,17.505170,,no,specialist: 'Maternity',no
+node,6811749041,Lifeline Hospital,78.604817,17.493471,,no,"private, no emergency tag",no
+node,6503384572,Lifespring Hospital,78.483278,17.466073,,no,"private, no emergency tag",no
+node,6548867226,LIMS HOSPITAL,78.384627,17.260259,,no,"private, no emergency tag",no
+node,6811749004,Lions Club Of Hyderabad Multi Speciality Hospital,78.442788,17.519821,,no,"private, no emergency tag",no
+node,6480033798,Lions Club of Hyderabad Sadhuram Eye Hospital,78.478163,17.407714,,no,non-emergency: 'Eye',no
+node,6513267731,Lions Dundoo Eye Institute,78.506220,17.450478,,no,non-emergency: 'Eye',no
+node,6505503898,Lions Patny Hospital,78.503478,17.450350,,no,"private, no emergency tag",no
+node,6510503879,Little Star Children's Hospital (A Unit Of Thirumala Child Health Services Pvt. Ltd),78.450353,17.427043,,no,specialist: 'Child',no
+node,6530792770,Live Life Hospital,78.399498,17.438303,,no,"private, no emergency tag",no
+node,6480067093,"Lotus Children's Hospital, Lakdikapul",78.461165,17.404114,,no,specialist: 'Child',no
+node,2428125212,Lucid Clinic,78.391161,17.497904,,no,non-emergency: 'Clinic',no
+way,331633380,lucid diagnostics,78.563115,17.476380,,no,non-emergency: 'diagnostic',no
+node,6489613991,M S Reddy Lions Eye Hospital,78.563108,17.457140,,no,non-emergency: 'Eye',no
+node,8760246825,MAA E.N.T. Hospitals,78.414327,17.427266,,no,"private, no emergency tag",no
+node,6495015780,Maa Ent Institute,78.457375,17.426077,,no,specialist: 'Ent',no
+node,6548789473,MAAX LIFE HOSPITALS,78.527649,17.345238,,no,"private, no emergency tag",no
+node,6485663642,Madhava Nursing Home,78.502094,17.440958,,no,"private, no emergency tag",no
+node,8759738256,Madhava Nursing Home,78.493626,17.440151,,no,"private, no emergency tag",no
+node,6811749001,Madhusudhan Hospital,78.396960,17.488394,,no,"private, no emergency tag",no
+node,6549371813,Magnas ENT Hospital,78.530836,17.368126,,no,specialist: 'ENT',no
+node,6216425386,Mahatma Sriramachandra Centenary Memorial Hospital,78.452506,17.394813,,no,"private, no emergency tag",no
+node,726240837,Mahavir Hospital and Research Centre,78.457063,17.403664,,no,"private, no emergency tag",no
+node,6507797498,Mahesh Hospital And Research Foundation,78.491496,17.400473,,no,"private, no emergency tag",no
+node,11082456129,Maholla Clinic,78.411550,17.456675,,no,non-emergency: 'Clinic',no
+node,6496875044,Majestic Hospital,78.421019,17.379978,,no,"private, no emergency tag",no
+node,6061219781,Malla Reddy Health City (MRHC),78.432605,17.545473,,no,"private, no emergency tag",no
+node,3534837998,Malla Reddy Narayana Multispeciality Hospital,78.433382,17.543987,,no,"private, no emergency tag",no
+node,8760595032,Mamata Academy of Medical Sciences Hospital,78.357472,17.538547,,no,"private, no emergency tag",no
+node,6484884147,Mamata Fertility Hospital,78.499169,17.439649,,no,non-emergency: 'Fertility',no
+node,2632328586,Mamata Nursing Home,78.395995,17.488855,,no,"private, no emergency tag",no
+way,691648389,Mamtha Hospital,78.397824,17.496697,,no,"private, no emergency tag",no
+node,6504097065,Manas Eye Hospital,78.424402,17.451483,,no,non-emergency: 'Eye',no
+node,6496940849,Manjary Multispeciality Hospital,78.542990,17.434898,,no,"private, no emergency tag",no
+node,6532260599,Manju Sudha Multispeciality Hospital,78.529242,17.369601,,no,"private, no emergency tag",no
+node,6549162110,MANKINDD HOSPITAL,78.480162,17.405516,,no,"private, no emergency tag",no
+node,6503438537,Mansoor Maternity And Childrens Hospital,78.456818,17.393511,,no,specialist: 'Maternity',no
+node,6512969319,Maruthi Hospital,78.515181,17.349732,,no,"private, no emergency tag",no
+node,6536841915,Maruthi Hospital,78.307211,17.505704,,no,"private, no emergency tag",no
+node,6487365747,Marvel Maternity and Nursing Home,78.478758,17.329252,,no,specialist: 'Maternity',no
+node,6485325429,Maternal Health and Research Trust,78.431708,17.424088,,no,"private, no emergency tag",no
+node,2354679489,Matpathy Clinic,78.392201,17.406849,no,no,non-emergency: 'Clinic',no
+node,6490770019,Matrika Hospital,78.460706,17.427416,,no,"private, no emergency tag",no
+node,6489610677,Matrix Hospital,78.540506,17.400237,,no,"private, no emergency tag",no
+node,6537312322,MaxCare Multi Speciality Hospital,78.261268,17.531160,,no,"private, no emergency tag",no
+way,378458223,Maxcure Hospital,78.471645,17.406525,,no,"private, no emergency tag",no
+node,6548782136,MAXCURE SUYOSHA WOMAN & CHILD HOSPITAL,78.378648,17.446436,,no,specialist: 'CHILD',no
+node,6531332945,Maxivision Eye Hospital,78.466364,17.445853,,no,non-emergency: 'Eye',no
+way,1122005587,Maxwell Hospital,78.422009,17.454461,,no,"private, no emergency tag",no
+node,6548823374,MAYFLOWER HOSPITAL FOR WOMEN & CHILDREN,78.552379,17.483271,,no,specialist: 'CHILD',no
+node,6549348757,MCS NEURO HOSPITAL,78.397743,17.492560,,no,"private, no emergency tag",no
+node,4417145293,med plus,78.489340,17.404583,,no,"private, no emergency tag",no
+node,4431246690,Med plus,78.489312,17.404482,,no,"private, no emergency tag",no
+node,6485435755,Meda Hospital Pvt. Ltd,78.537314,17.483702,,no,"private, no emergency tag",no
+node,6539071275,Medi Sight Eye Care centre,78.523738,17.358799,,no,non-emergency: 'Eye',no
+node,6503211364,Medi Vision Eye Care Centre,78.447950,17.398849,,no,non-emergency: 'Eye',no
+node,6248864185,Medical Store,78.396953,17.494924,,no,"private, no emergency tag",no
+node,6485500890,Medicare Hospital,78.549560,17.340328,,no,"private, no emergency tag",no
+node,6811749118,Medicare Hospital,78.463608,17.355470,,no,"private, no emergency tag",no
+node,13337356007,Medicare Hospitals,78.548386,17.349695,,no,"private, no emergency tag",no
+node,13531355136,Medicover,78.377560,17.455214,,no,"private, no emergency tag",no
+node,8733731577,"Medicover Hospital ,Chandanagar",78.314618,17.498279,,no,"private, no emergency tag",no
+node,6846423892,Medicure Diagnostic and Research Center(Alekhya Scanning Center),78.454415,17.395367,,no,non-emergency: 'Diagnostic',no
+node,6547206093,MEDISYS HOSPITALS (A UNIT OF OXYEN MEDICARE CANCER CARE PVT LTD ),78.557759,17.341150,,no,non-emergency: 'CANCER',no
+node,6549150687,MEDIVISION SUPER SPECIALTY HOSPITAL,78.447238,17.516229,,no,"private, no emergency tag",no
+node,11027534564,Medkid children's hospital,78.448707,17.430249,,no,specialist: 'child',no
+node,6494489670,Meds Hospital,78.462008,17.365505,,no,"private, no emergency tag",no
+node,6549439330,MedWise Hospital (A unit of Chirayu Avigna Healthcare),78.396851,17.490815,,no,"private, no emergency tag",no
+node,3506878894,Meena Hospital,78.521851,17.441650,,no,"private, no emergency tag",no
+node,6528301302,Meenakshi Mother and Child Hospital,78.554149,17.513097,yes,no,specialist: 'Child' [desk review 2026-12-23: name + OSM tags only],yes
+node,6494412250,Merit Care Hospital,78.398375,17.493721,,no,"private, no emergency tag",no
+node,6549332628,METRO CURE HOSPITAL,78.501002,17.372615,,no,"private, no emergency tag",no
+node,11937489795,"MG Govt Maternity Hospital, Petla Burz",78.467418,17.368462,,no,specialist: 'Maternity',no
+node,6486930279,Micro Care Ent Hospital and Research Institute,78.398545,17.494024,,no,specialist: 'Ent',no
+node,6505499664,Midas ENT Head and Neck Super Speciality Hospital,78.516868,17.368902,,no,specialist: 'ENT',no
+node,6560362897,Military Hospital,78.517031,17.472279,,no,"private, no emergency tag",no
+node,8759531975,Mina multi speciality Hospital,78.483844,17.373049,,no,"private, no emergency tag",no
+node,6487886439,Mirra Multi Specialty Hospital,78.356466,17.504470,,no,"private, no emergency tag",no
+node,12185383852,MK Dentistry,78.455663,17.395148,yes,no,non-emergency: 'Dentist' [desk review 2026-12-23: name + OSM tags only],yes
+node,11938622049,MNJ Institute of Oncology and Regional Cancer Center,78.460193,17.392244,,no,non-emergency: 'Oncology',no
+way,238298641,"Modern Government Maternity Hospital, Petla Burz",78.467415,17.368448,no,no,specialist: 'Maternity',no
+node,11082456132,Mohammadi Clinic,78.410381,17.456434,,no,non-emergency: 'Clinic',no
+node,6508963155,Moosi Maternity and Genernal Hospital,78.497161,17.375891,,no,specialist: 'Maternity',no
+node,6562677269,Motherhood Clinic,78.374227,17.430028,,no,non-emergency: 'Clinic',no
+node,6549437828,MOTHERHOOD FERTILITY CENTRE,78.345239,17.496072,,no,non-emergency: 'FERTILITY',no
+node,6487670477,Muslim Maternity and Children's Hospital,78.489881,17.375164,,no,specialist: 'Maternity',no
+node,7008089080,Mythri Clinic,78.415654,17.503517,,no,non-emergency: 'Clinic',no
+node,6502946680,Mythri Hospital,78.429241,17.383663,,no,"private, no emergency tag",no
+node,10112896286,Mythri Hospital,78.429285,17.383620,,no,"private, no emergency tag",no
+node,6497026146,Mythri Multi Speciality Hospital,78.314448,17.498235,,no,"private, no emergency tag",no
+node,6811749075,Nadipathy Hospital,78.568712,17.321219,,no,"private, no emergency tag",no
+node,6549141640,NAIDU EYE HOSPITAL,78.341565,17.494432,,no,non-emergency: 'EYE',no
+node,6548918441,Nakshatra Hospitals,78.557042,17.362388,,no,"private, no emergency tag",no
+node,9369555762,Nandini,78.564725,17.452744,,no,"private, no emergency tag",no
+node,8763276400,Nandini Hospital,78.554012,17.486746,,no,"private, no emergency tag",no
+node,8759181367,Navodaya Hospital,78.486060,17.441665,,no,"private, no emergency tag",no
+node,6078227506,Neelima - Sanath Nagar,78.438865,17.456434,,no,"private, no emergency tag",no
+node,6560815058,Neelima Hospital,78.425652,17.456222,,no,"private, no emergency tag",no
+node,6505556901,NEO BBC Childrens Hospital,78.510062,17.403051,yes,no,specialist: 'Child' [desk review 2026-12-23: name + OSM tags only],yes
+node,6505352702,Neo Retina Eye Care,78.472845,17.396787,,no,non-emergency: 'Eye',no
+node,6496578004,Neo Vision Eye Care and Laser Center,78.544087,17.417111,,no,non-emergency: 'Eye',no
+node,6487281382,NephroPlus Dialysis Centre,78.509942,17.450289,,no,"private, no emergency tag",no
+node,6549331502,NEPHROPLUS KIDNEY CARE HOSPITALS,78.433864,17.416150,,no,"private, no emergency tag",no
+node,6484867650,Nest Children's Hospital,78.500420,17.459337,,no,specialist: 'Child',no
+node,6548807629,NETHRA EYE INSTITUE,78.442569,17.439183,,no,non-emergency: 'EYE',no
+node,6549358302,NETRA EYE AND MULTI SPECIALITY HOSPITAL,78.454166,17.495530,,no,non-emergency: 'EYE',no
+node,6482100116,New Life Line Multi Specialty Hospital,78.564727,17.487847,,no,"private, no emergency tag",no
+node,6216425387,Nice Hospital,78.456213,17.397239,,no,"private, no emergency tag",no
+node,6494269592,Nightingale Hospital,78.509449,17.351200,,no,"private, no emergency tag",no
+node,6497913444,Nikhil Hospital,78.520396,17.368210,,no,"private, no emergency tag",no
+node,6561161964,Nikhil Hospital,78.437083,17.430340,,no,"private, no emergency tag",no
+node,11936158149,Niloufer Hospital,78.461038,17.398681,,no,"private, no emergency tag",no
+way,238195448,Niloufer Hospital,78.461454,17.398836,,no,"private, no emergency tag",no
+way,246257880,NIRD Health Centre,78.404586,17.314006,,no,non-emergency: 'NIRD',no
+node,5876735151,NIRD heatlth centre,78.404596,17.314054,yes,no,non-emergency: 'NIRD' [desk review 2026-12-23: name + OSM tags only],yes
+way,356535887,"Nirmala Maternity, Orthopaedic & General Hospital",78.451799,17.394349,,no,"private, no emergency tag",no
+node,6485441362,Nisha Hospital,78.462682,17.394420,,no,"private, no emergency tag",no
+node,6485594351,Niyar Nursing Home,78.487996,17.331301,,no,"private, no emergency tag",no
+way,238194521,Nizamia Government General Hospital,78.475041,17.360362,,no,"Unani hospital (Nizamia Tibbi), no allopathic emergency care [desk review 2026-12-23: name + OSM tags only]",yes
+node,2607590422,Nova ENT Hospital,78.457264,17.418436,,no,specialist: 'ENT',no
+node,6549184413,Oakridge Hospitals,78.385505,17.444840,,no,"private, no emergency tag",no
+node,6497571978,Oarchid Hospital,78.534374,17.368848,,no,"private, no emergency tag",no
+node,8759273395,Oasis Fertility Centre,78.489930,17.441949,,no,non-emergency: 'Fertility',no
+node,8759319675,Oasis Fertility Centre,78.420434,17.426388,,no,non-emergency: 'Fertility',no
+node,14065542879,"Office Of The Director Of Health, Telangana",78.488338,17.388100,,no,"private, no emergency tag",no
+node,727283253,Old Apollo Hospital,78.481411,17.398559,,no,"private, no emergency tag",no
+node,5636923030,OM Sai Hospital,78.508731,17.313698,,no,"private, no emergency tag",no
+way,356271386,Omega Hospital,78.424019,17.413590,,no,"private, no emergency tag",no
+node,11770988839,Omega Hospitals,78.367581,17.436425,,no,"private, no emergency tag",no
+node,1598149460,Omni Hospital,78.538748,17.368478,,no,"private, no emergency tag",no
+node,6563250152,Omni Hospital - Banjara Hills,78.442825,17.407408,,no,"private, no emergency tag",no
+node,8760672940,OMNI Hospitals,78.410957,17.485384,,no,"private, no emergency tag",no
+node,13334012866,Oneders Clinics,78.399991,17.409064,,no,non-emergency: 'Clinic',no
+node,6549290634,ORIENT EYE HOSPITAL,78.430725,17.394264,,no,non-emergency: 'EYE',no
+node,8233811325,Osmania clinic,78.501893,17.371344,,no,non-emergency: 'clinic',no
+node,6560524869,Osmania General Hospital's Blood Bank,78.474026,17.372843,,no,non-emergency: 'Blood Bank',no
+node,4576325189,OXYGEN AND Medicity Hospital,78.557641,17.341672,,no,"private, no emergency tag",no
+node,2217950153,OZONE HOSPITALS,78.545068,17.359429,,no,"private, no emergency tag",no
+node,6549322814,Ozone Hospitals,78.516005,17.506440,,no,"private, no emergency tag",no
+node,4614311358,Pace Hospital,78.469498,17.444478,,no,"private, no emergency tag",no
+way,356159628,Pace Hospitals,78.384057,17.446760,,no,"private, no emergency tag",no
+node,8748479530,"Pace Hospitals ,Madinaguda",78.347075,17.494023,,no,"private, no emergency tag",no
+node,6549400717,PACIFIC CLINICS (A Unit of Pacific Hospitals Pvt Ltd.),78.371508,17.419476,,no,non-emergency: 'CLINIC',no
+node,6507652189,Padmaavathi Netralaya,78.401312,17.491511,,no,"private, no emergency tag",no
+node,6532327920,Padmaja Hospital,78.521356,17.347104,,no,"private, no emergency tag",no
+node,8760926820,Padmaja Hospital,78.399415,17.486946,,no,"private, no emergency tag",no
+node,6537210759,Padmavathi Hospital,78.529657,17.344506,,no,"private, no emergency tag",no
+node,6549172458,PADMVATI MEDICAL CENTRE,78.532203,17.426232,,no,"private, no emergency tag",no
+node,5539102501,PANACEA MERIDIAN HOSPITAL,78.300147,17.508761,,no,"private, no emergency tag",no
+way,265036384,pananeeya dental hospital,78.534064,17.364848,,no,non-emergency: 'dental',no
+node,6537199550,Paramitha Children's Hospital,78.544877,17.359725,,no,specialist: 'Child',no
+node,8761004351,Paramitha Children's Hospital,78.544442,17.358203,,no,specialist: 'Child',no
+node,6490004584,Partha Dental Clinic,78.479339,17.405920,,no,non-emergency: 'Dental',no
+node,8759356830,Partha Dental Skin Hair Clinic,78.450502,17.438752,,no,non-emergency: 'Dental',no
+node,6487670042,Parvathi Multispeciality Hospital,78.501442,17.456549,,no,"private, no emergency tag",no
+node,8760933526,Pathcare Labs Pvt Ltd,78.469159,17.444713,,no,"private, no emergency tag",no
+node,6504107685,Pavithra Hospital,78.481990,17.467585,,no,"private, no emergency tag",no
+node,6559338844,Pavithra Nursing Home,78.423693,17.440118,,no,"private, no emergency tag",no
+node,8386256231,People's health care,78.436291,17.536194,,no,"private, no emergency tag",no
+node,6490943594,People's Hospital,78.265055,17.531698,,no,"private, no emergency tag",no
+node,8386235346,People's Hospital,78.396873,17.518463,,no,"private, no emergency tag",no
+node,8763519730,People's Hospital,78.413422,17.482902,,no,"private, no emergency tag",no
+way,355688230,People's Hospital,78.396871,17.518463,,no,"private, no emergency tag",no
+node,6504286989,Peoples Health Centre,78.452302,17.457585,,no,"private, no emergency tag",no
+way,357971564,Pharmacy,78.526170,17.386971,,no,"private, no emergency tag",no
+node,13285248846,Pi Health Hospital,78.360576,17.448241,,no,"private, no emergency tag",no
+node,13673824534,Pilies Clinic,78.469022,17.375007,,no,non-emergency: 'Clinic',no
+node,6811749006,Pooja Hospital,78.601808,17.489822,,no,"private, no emergency tag",no
+node,6078236947,Poojitha Hospital,78.436927,17.456281,no,no,"private, no emergency tag",no
+way,331629144,Poulomi Hospital,78.552897,17.482614,,no,"private, no emergency tag",no
+node,9852600026,PRAANAA PAIN CLINIC,78.428614,17.364641,,no,non-emergency: 'CLINIC',no
+node,6484730153,Praanadah Hospital,78.394275,17.437247,,no,"private, no emergency tag",no
+node,8759381105,"Praba's VCare Health Clinic (P) Ltd, Gachibowli",78.363150,17.450711,,no,non-emergency: 'Clinic',no
+node,6477289985,Pragna Hospital,78.449832,17.423810,,no,"private, no emergency tag",no
+node,6484888144,Praja Sai Hospital,78.492862,17.407326,,no,"private, no emergency tag",no
+node,6482139039,Pranaam Hospitals,78.339880,17.496613,,no,"private, no emergency tag",no
+node,6484727717,Prasad Hospital,78.401562,17.492061,,no,"private, no emergency tag",no
+way,853755273,Prasad Hospital,78.395617,17.505627,,no,"private, no emergency tag",no
+node,8760858403,"Prasad Hospitals ,Nacharam",78.555126,17.438405,,no,"private, no emergency tag",no
+node,6505550308,Prashamsha Hospital,78.509568,17.503255,,no,"private, no emergency tag",no
+node,8759154274,Prathima Hospitals,78.495225,17.390262,,no,"private, no emergency tag",no
+node,6494135269,Pratibha Maternity Home,78.505088,17.471166,,no,specialist: 'Maternity',no
+node,8733734629,"Preeti Urology & Kidney Hospital ,BHEL, Lingampally",78.316862,17.494321,,no,"private, no emergency tag",no
+node,6480117503,Preeti Urology and Kidney Hospital,78.396910,17.491293,,no,"private, no emergency tag",no
+node,6505671806,Prema Eye Care Centre,78.554130,17.481133,,no,non-emergency: 'Eye',no
+node,6485824573,Premier Hospital,78.426872,17.391577,,no,"private, no emergency tag",no
+node,6498013229,Prerana Hospital,78.409665,17.484890,,no,"private, no emergency tag",no
+way,608308376,Primary Healthcare Center,78.583852,17.412373,no,no,"private, no emergency tag",no
+node,6222433385,Primary Veternary Hospital,78.454341,17.397962,,no,"private, no emergency tag",no
+node,6487092948,Princess Durru Shehvar Children's And General Hospital,78.482658,17.367312,,no,"private, no emergency tag",no
+node,6811749040,Prolife Hospital,78.389431,17.400366,,no,"private, no emergency tag",no
+way,1430785676,Pulse Clinics and Diagnostics,78.503090,17.450405,,no,non-emergency: 'Clinic',no
+node,6512526669,Pulse Hospital,78.448199,17.490095,,no,"private, no emergency tag",no
+node,6487920155,Pulse Hospitals,78.504133,17.421726,,no,"private, no emergency tag",no
+node,6505303419,Pushpa Maternity and Nursing Home,78.500815,17.371040,,no,specialist: 'Maternity',no
+node,4715099192,Pushpagiri Eye Institute,78.504343,17.443909,,no,non-emergency: 'Eye',no
+node,2715310996,Radha Rani Nursing Home,78.482110,17.406960,,no,"private, no emergency tag",no
+node,6493463498,Ragani Children's Hospital,78.447014,17.514184,,no,specialist: 'Child',no
+node,6532315949,Raghava Hospital,78.534006,17.371643,,no,"private, no emergency tag",no
+node,3159027236,Raghava Multi Speciality Hospital,78.442095,17.438824,,no,"private, no emergency tag",no
+node,6488677506,Raghavendra Hospital,78.567855,17.474771,,no,"private, no emergency tag",no
+node,6486149790,Raghavendra Orthopaedic and Diagnostic Centre,78.478405,17.457020,,no,non-emergency: 'Diagnostic',no
+node,6487609803,Ragi Hospital,78.341072,17.495754,,no,"private, no emergency tag",no
+way,1123874129,Ragi hospital,78.410496,17.493865,,no,"private, no emergency tag",no
+node,626897112,Rahmat Ali hospital,78.485988,17.367227,,no,"private, no emergency tag",no
+node,9369549952,Rahul Meidials,78.564877,17.452737,,no,"private, no emergency tag",no
+node,8759707780,"Railway Health Unit, Kachiguda",78.495036,17.386706,,no,"private, no emergency tag",no
+node,9924565993,Railway hospital,78.546132,17.443450,,no,"private, no emergency tag",no
+node,4625163789,Rainbow children Hospital,78.558808,17.341816,,no,specialist: 'child',no
+node,8748429666,Rainbow Children Hospital,78.372010,17.455462,,no,specialist: 'Child',no
+node,8760787195,Rainbow Children's Medicare Pvt Ltd,78.499280,17.455719,,no,specialist: 'Child',no
+node,6504110557,Rainbow Childrens Hospital,78.384153,17.499785,yes,no,specialist: 'Child' [desk review 2026-12-23: name + OSM tags only],yes
+way,860550549,Rainbow Children’s Hospital,78.431926,17.425449,,no,specialist: 'Child',no
+node,6479951769,"Rainbow Hospital for Women and Children, Secunderabad",78.500828,17.455319,,no,specialist: 'Child',no
+node,894082503,Rainbow Hospitals,78.447569,17.414814,,no,"private, no emergency tag",no
+node,5783995954,Raja Hospital,78.344827,17.494334,,no,"private, no emergency tag",no
+node,6549159475,RAJA HOSPITAL,78.439919,17.436656,,no,"private, no emergency tag",no
+node,6491342836,Rajagiri Hospitals,78.543470,17.410791,,no,"private, no emergency tag",no
+node,6537360032,Rajitha Hospital,78.364031,17.450697,,no,"private, no emergency tag",no
+node,6177956183,RAJUS DENTAL,78.546573,17.457111,yes,no,non-emergency: 'DENTAL' [desk review 2026-12-23: name + OSM tags only],yes
+node,6532347117,Rajya Lakshmi Hospital,78.574755,17.335864,,no,"private, no emergency tag",no
+node,6505329556,Raksha Multi Speciality Hospital,78.557594,17.339818,,no,"private, no emergency tag",no
+node,6484901165,Ram Hospital,78.447645,17.516081,,no,"private, no emergency tag",no
+node,6549186461,RAMA EYE HOSPITAL,78.471264,17.391043,,no,non-emergency: 'EYE',no
+node,6811749141,Raman Hospital,78.453247,17.495658,,no,"private, no emergency tag",no
+node,6491362879,Ramana Maternity Nursing Home,78.509534,17.393720,,no,specialist: 'Maternity',no
+node,6494447237,Ramantapur Hospital,78.533953,17.397492,,no,"private, no emergency tag",no
+way,238860802,Ramdev Rao Hospital,78.406916,17.490198,,no,"private, no emergency tag",no
+node,2712623077,ramesh eye care,78.489497,17.408909,,no,non-emergency: 'eye',no
+node,6549236738,RAMESH LASIK & LASER CENTRE,78.484727,17.398558,,no,"private, no emergency tag",no
+node,6505307085,Ramya Nursing Home,78.483779,17.475959,,no,"private, no emergency tag",no
+node,6484947325,Ratna Maternity and Nursing Home,78.506859,17.353494,,no,specialist: 'Maternity',no
+way,417285596,Ravi Helios Hospital,78.483162,17.411009,,no,"private, no emergency tag",no
+node,6494242172,Ravi Hospital,78.400056,17.493629,,no,"private, no emergency tag",no
+node,13020731415,Reborn Skin and Hair Clinic,78.387240,17.473116,,no,non-emergency: 'Hair',no
+node,6217853185,Red Cross Nature Cure Centre,78.420762,17.425798,,no,"private, no emergency tag",no
+node,6549122919,Refracto Eye Hospital,78.478804,17.507266,,no,non-emergency: 'Eye',no
+node,6549198596,REFRACTO EYE HOSPITAL (A GROUP OF CREDIBLE HEALTH CARE PVT LTD ),78.366907,17.462002,,no,non-emergency: 'EYE',no
+node,4413453793,RELIEF HOSPITAL,78.416165,17.398382,no,no,"private, no emergency tag",no
+way,341185823,Remedy Hospital,78.396680,17.495446,,no,"private, no emergency tag",no
+node,1050844412,Remedy Hospitals,78.456740,17.463622,,no,"private, no emergency tag",no
+node,8760794581,Remedy Hospitals,78.390805,17.485504,,no,"private, no emergency tag",no
+way,341192059,Remedy Hosptials,78.398536,17.494684,,no,"private, no emergency tag",no
+node,13227662859,Renova Hospitals,78.414395,17.373368,,no,"private, no emergency tag",no
+node,9679093983,Rikshith medical,78.603839,17.436611,,no,"private, no emergency tag",no
+node,6548828778,RISE CHILDRENS HOSPITAL (A UNIT OF RISE HOSPITALS PVT. LTD.),78.429708,17.380234,,no,specialist: 'CHILD',no
+node,6486059355,Rishab Eye Centre,78.533401,17.481000,,no,non-emergency: 'Eye',no
+node,6811749059,RM Hospital,78.299853,17.510164,,no,"private, no emergency tag",no
+node,14371027673,RNC Hospitals,78.449620,17.464830,,no,"private, no emergency tag",no
+node,6220365686,Rohan Hospital,78.451908,17.394634,,no,"private, no emergency tag",no
+node,6652963085,"Royal Ear, Nose and Throat (ENT) Hospital",78.482281,17.385132,,no,specialist: 'ENT',no
+node,6489607238,Royal Hospital For Dentistry and Facial Surgery,78.456985,17.412147,,no,non-emergency: 'Dentist',no
+node,6511011214,RR Hospital,78.483121,17.521837,,no,"private, no emergency tag",no
+node,6489964063,RR Orthopedic Hospital,78.322682,17.495421,,no,"private, no emergency tag",no
+node,6502966455,Rukkus Dental Hospital & Implant Center,78.499034,17.394801,,no,non-emergency: 'Dental',no
+node,6549338256,RUSSH SUPER SPECIALITY HOSPITAL,78.477497,17.499772,,no,"private, no emergency tag",no
+node,8759371402,S L Diagnostic Center,78.461228,17.410217,,no,non-emergency: 'Diagnostic',no
+node,6549301486,S M HOSPITAL,78.209044,17.544868,,no,"private, no emergency tag",no
+node,6566862238,S.S Multi Speciality Hospital,78.550784,17.336952,,no,"private, no emergency tag",no
+node,6488469834,S.V. Hospital,78.450482,17.446770,,no,"private, no emergency tag",no
+node,5563162636,S.V. Pooja Hospital,78.384027,17.498762,,no,"private, no emergency tag",no
+node,6503431563,S.V.K. Hospital Private Ltd.,78.446580,17.511919,,no,"private, no emergency tag",no
+node,6485134606,Sadanand Nursing Home,78.424240,17.440625,,no,"private, no emergency tag",no
+node,6573966514,SAFE CHLIDRENS HOSPITAL,78.514271,17.369670,,no,"private, no emergency tag",no
+node,6549296470,SAFE KIDS HOSPITALS PRIVATE LIMITED,78.429538,17.375307,,no,"private, no emergency tag",no
+node,6505485733,Sagar Hospital,78.389022,17.485883,,no,"private, no emergency tag",no
+node,6490329242,Sagar Lal Memorial Hospital and Matadin Goel Research Center,78.498847,17.415665,,no,"private, no emergency tag",no
+node,6503086685,Sai Anurag Hosptial,78.326822,17.494670,,no,"private, no emergency tag",no
+node,13169104952,Sai Ayush Ayurveda Hospital,78.387200,17.473193,,no,non-emergency: 'Ayurved',no
+node,6559228898,Sai Bhavani Super Speciality Hospital,78.447301,17.516281,,no,"private, no emergency tag",no
+node,12852366410,Sai charan Children's hospital,78.529906,17.395982,,no,specialist: 'Child',no
+way,331773168,Sai Datta Hospital,78.519153,17.396632,,no,"private, no emergency tag",no
+node,6537551275,Sai Ganesh Multi Speciality Hospital,78.264668,17.528997,,no,"private, no emergency tag",no
+node,6549381430,SAI GURU RAGHAVENDRA ORTHOPEADIC & MULTISPECIALITY,78.478634,17.456650,,no,"private, no emergency tag",no
+node,6489786900,Sai Institute Of Arthroscopy And Sports Injury,78.452422,17.418620,,no,"private, no emergency tag",no
+node,6510472444,Sai Jyothi Eye Institute,78.502716,17.446687,,no,non-emergency: 'Eye',no
+node,6490181234,Sai Krishna Neuro Hospital,78.495928,17.389948,,no,"private, no emergency tag",no
+way,1409678578,Sai Krishna Neuro Hospital,78.495875,17.390091,,no,"private, no emergency tag",no
+node,6537306558,Sai Nikith Speciality Hospital And Laproscopic Centre,78.540990,17.374065,,no,"private, no emergency tag",no
+node,6495375554,Sai Nursing Home,78.504726,17.360188,,no,"private, no emergency tag",no
+node,6484721973,Sai Preethi Life Line Hospital,78.441923,17.394293,,no,"private, no emergency tag",no
+node,6811749182,SAI RAM MULTI SPECIALITY HOSPITAL (ARK HEALTH CARE PVT LTD),78.525526,17.365936,,no,"private, no emergency tag",no
+node,6494458034,Sai Sanjeevini Hospital,78.543222,17.360893,,no,"private, no emergency tag",no
+node,6495284151,Sai Sharan Hospital,78.557288,17.339385,,no,"private, no emergency tag",no
+node,6549440030,SAI SIDDHARTHA HOSPITAL,78.444989,17.517141,,no,"private, no emergency tag",no
+node,6487305068,Sai Siva Children’s Hospital,78.324019,17.494199,,no,specialist: 'Child',no
+node,6548894505,SAI SURYA HOSPITAL,78.428075,17.361259,,no,"private, no emergency tag",no
+way,410283789,Sai Vani Super Specialty Hospital,78.483465,17.410913,,no,"private, no emergency tag",no
+node,6532267718,Sai Venkateshwara Hospital,78.529845,17.344440,,no,"private, no emergency tag",no
+node,7246517948,saidatha homeo stores and clinic,78.391272,17.486653,,no,non-emergency: 'homeo',no
+node,6485092243,Sainath Hospital,78.440666,17.439095,,no,"private, no emergency tag",no
+node,6811749178,Sakhi Hospital,78.564545,17.329304,,no,"private, no emergency tag",no
+node,6811749134,Salamah Hospital,78.426449,17.392180,,no,"private, no emergency tag",no
+node,6485873602,Saluja Hospital,78.502882,17.435076,,no,"private, no emergency tag",no
+node,7025820915,Samanta Homeopathy,78.388090,17.441378,,no,non-emergency: 'Homeo',no
+node,6494956566,Sandeep Nursing Home,78.388175,17.484821,,no,"private, no emergency tag",no
+node,6485786103,Sandhya Nursing Home,78.327158,17.493221,,no,"private, no emergency tag",no
+node,6495023719,Sanjeevani Children and General Hospital,78.454187,17.496063,,no,"private, no emergency tag",no
+node,6548846382,SANJEEVANI HOSPITAL,78.552123,17.373916,,no,"private, no emergency tag",no
+way,1300732264,Sankaraya Eye Hospital,78.349939,17.401655,,no,non-emergency: 'Eye',no
+node,6489688950,Santhigiri Auyrveda and Siddha Hospital,78.452197,17.422912,,no,"private, no emergency tag",no
+node,6495079282,Santoshi Maternity Hospital,78.536029,17.446617,,no,specialist: 'Maternity',no
+node,6549295174,Saptagiri Hospital,78.530161,17.369096,,no,"private, no emergency tag",no
+node,6494788582,Sarada Nursing Home,78.340439,17.494784,,no,"private, no emergency tag",no
+node,3541446144,Saraswathi Nursing Home,78.391611,17.416022,,no,"private, no emergency tag",no
+node,14076472617,Saritha Dental Clinic,78.399687,17.487738,,no,non-emergency: 'Dental',no
+node,11001534025,Sarojini Devi EYE Hospital,78.491192,17.413723,,no,non-emergency: 'EYE',no
+node,6811749029,Saroornagar Hospital,78.532407,17.354892,,no,"private, no emergency tag",no
+node,6489835094,Sathya Hospital,78.564838,17.401288,,no,"private, no emergency tag",no
+node,6493489981,Sathya Kidney Centre and Super Speciality Hospital,78.482119,17.404780,,no,"private, no emergency tag",no
+node,634123949,Satya Hospital,78.512174,17.407574,,no,"private, no emergency tag",no
+node,6632844432,Satya Multi Speciality Hospital,78.565426,17.418915,,no,"private, no emergency tag",no
+node,8760959031,Save Hospitals,78.587539,17.405837,,no,"private, no emergency tag",no
+node,6549364392,SBR Pulse Hospital,78.535807,17.367381,,no,"private, no emergency tag",no
+node,6494422626,SECUNDERABAD NURSING HOME,78.504999,17.445811,,no,"private, no emergency tag",no
+node,6549358836,SECUNDERABAD WOMENS HOSPITAL,78.480377,17.439200,,no,"private, no emergency tag",no
+node,6505507940,Seethal Nursing Home,78.427112,17.429934,,no,"private, no emergency tag",no
+node,6490833350,Seha Hospital,78.462293,17.404143,,no,"private, no emergency tag",no
+relation,5321005,Shadan Hospital,78.373783,17.352081,,no,"private, no emergency tag",no
+node,6548877079,Shadow Hospitals,78.603297,17.327032,,no,"private, no emergency tag",no
+node,8941817855,Shakti Ayurvedic Clinic,78.508942,17.447597,no,no,non-emergency: 'Ayurved',no
+node,6485603800,Shalini Hospitals,78.495764,17.392533,,no,"private, no emergency tag",no
+node,6811749024,Shalivahana Multi Speciality Hospitals,78.522991,17.372487,,no,"private, no emergency tag",no
+node,6485852123,Shamshad Children's Hospital,78.417534,17.397924,,no,specialist: 'Child',no
+node,6504123689,Shantilal Navodaya Multi Speciality Hospital,78.513626,17.398678,,no,"private, no emergency tag",no
+node,6549324353,SHARADA EYE CARE,78.570808,17.335539,,no,non-emergency: 'EYE',no
+node,6487677480,Shashi Hospital,78.521370,17.369542,,no,"private, no emergency tag",no
+node,6935540196,SHEKAR HOSPITAL,78.481643,17.478755,,no,"private, no emergency tag",no
+node,6498040562,Shekars Ent Hospital,78.500636,17.462099,,no,specialist: 'Ent',no
+node,6496960846,Shenoy Nursing Home,78.508915,17.447807,,no,"private, no emergency tag",no
+node,6505170700,Shilpa Nursing Home,78.360020,17.494765,,no,"private, no emergency tag",no
+node,6549292101,SHINE CHILDREN'S HOSPITAL,78.552046,17.348250,,no,specialist: 'CHILD',no
+node,11027534552,Shishira hospitals,78.445573,17.431772,,no,"private, no emergency tag",no
+node,6811748990,Shiva Homoeo Stores and clinic,78.440725,17.442029,,no,non-emergency: 'Homoeo',no
+node,6505167632,Shiva Sai Hospital,78.566655,17.400472,,no,"private, no emergency tag",no
+node,6811749150,Shobha Hospital,78.382573,17.400359,,no,"private, no emergency tag",no
+node,8763466088,Shraddha Hospital,78.657220,17.456777,,no,"private, no emergency tag",no
+node,8763598296,Shree Healthcare Multi Specialty Hospital,78.579468,17.400987,,no,"private, no emergency tag",no
+node,6510356260,Shree Hospital,78.438897,17.430600,,no,"private, no emergency tag",no
+node,6489762038,Shree Jaya Krishna Hospital,78.531912,17.397102,,no,"private, no emergency tag",no
+node,6549341748,SHREE POOJA HOSPITAL,78.547014,17.423032,,no,"private, no emergency tag",no
+way,253465843,Shreeda Children's Hospital,78.570838,17.401095,,no,specialist: 'Child',no
+node,7113646686,Shresta hospital,78.445743,17.436622,,no,"private, no emergency tag",no
+node,4517094891,Shresta Orange Hospitals,78.553781,17.345107,,no,"private, no emergency tag",no
+node,6846152948,SHREYA HOSPITAL,78.423556,17.450948,,no,"private, no emergency tag",no
+node,6811749146,Shreya Hospitals,78.320245,17.479508,,no,"private, no emergency tag",no
+node,6498046738,Shreyas Hospital,78.562689,17.477900,,no,"private, no emergency tag",no
+node,6549313395,SHRI ADITHYA HOSPITALS,78.589306,17.501572,,no,"private, no emergency tag",no
+node,6498031548,Shubhodaya Nursing Home,78.504968,17.438114,,no,"private, no emergency tag",no
+node,6549206565,SHYAM HOSPITAL,78.557235,17.323027,,no,"private, no emergency tag",no
+way,1568846336,siddarth hospital,78.346527,17.494236,,no,"private, no emergency tag",no
+way,1568846337,siddarth neuro hospital,78.346523,17.493938,,no,"private, no emergency tag",no
+way,356484492,SIDDHARTH EYE CENTRE,78.482386,17.394004,,no,non-emergency: 'EYE',no
+node,6532278196,Sidhartha Nursing Home,78.312988,17.502201,,no,"private, no emergency tag",no
+node,3391103941,Sigma Hospitals,78.443175,17.522082,,no,"private, no emergency tag",no
+node,6532348899,Sigma Hospitals,78.520622,17.368030,,no,"private, no emergency tag",no
+way,319567707,Sir Ronald Ross Institute of Tropical and Communicable Diseases (FEVER HOSPITAL),78.501008,17.396390,,no,"private, no emergency tag",no
+node,6497354554,Siris Hospital,78.544106,17.409765,,no,"private, no emergency tag",no
+node,5679345122,Sitara medical center,78.470712,17.349712,,no,"private, no emergency tag",no
+node,6375038698,Siva Eye Hospital,78.527610,17.370314,,no,non-emergency: 'Eye',no
+node,8760895243,Sivananda Rehabilitation Home,78.408386,17.488840,,no,"private, no emergency tag",no
+node,12536226054,SK + Diagnostics,78.568160,17.475450,,no,non-emergency: 'Diagnostic',no
+node,6811749151,SKIMS Hospital,78.567016,17.402344,,no,"private, no emergency tag",no
+node,6503410509,SKM Multi Speciality Hospital,78.484996,17.471393,,no,"private, no emergency tag",no
+node,6811749142,Skorts Multi Speciality Clinics,78.434617,17.443615,,no,non-emergency: 'Clinic',no
+node,8759169871,SKS Hospital,78.485776,17.475310,,no,"private, no emergency tag",no
+node,8763591483,SLG Hospitals,78.362587,17.528168,,no,"private, no emergency tag",no
+node,6549314900,Smart Vision Eye Hospitals Pvt Ltd,78.400815,17.489379,,no,non-emergency: 'Eye',no
+node,6549219226,SMART VISION EYE SPECIALITIES PRIVATE LIMITED,78.439882,17.428899,,no,non-emergency: 'EYE',no
+node,6484931583,Smiline Dental Hospital,78.448707,17.429802,,no,non-emergency: 'Dental',no
+node,6484856482,Smt. Bhagwan Devi Hospital,78.473199,17.364441,,no,"private, no emergency tag",no
+node,6548874152,SOLIS EYE CARE HOSPITALS PVT LTD,78.571436,17.473687,,no,non-emergency: 'EYE',no
+node,6484905715,Soorya Orthopaedic Hospital,78.569265,17.473803,,no,"private, no emergency tag",no
+node,6505570504,Soumya Multispeciality Hospital,78.500777,17.459133,,no,"private, no emergency tag",no
+node,6549315980,SOUTHERN GEM HOSPITAL,78.475422,17.405834,,no,"private, no emergency tag",no
+way,355979902,Southern Regional Centre of Ali Yavar Jung National Institute for the Hearing Handicapped (AYJNIHH),78.489506,17.468745,,no,"private, no emergency tag",no
+way,356464777,Sowmya Children's Hospital,78.443824,17.443028,yes,no,specialist: 'Child' [desk review 2026-12-23: name + OSM tags only],yes
+node,6494474204,Sowmya Hospital,78.508434,17.409733,,no,"private, no emergency tag",no
+node,6511672655,Sowmya Hospital,78.437815,17.447338,,no,"private, no emergency tag",no
+node,6505370525,Spark Eye Care Hospital,78.507729,17.372432,,no,non-emergency: 'Eye',no
+node,5538998266,Spark Hospitals,78.582654,17.402749,,no,"private, no emergency tag",no
+node,6486039380,Sravani Hospital,78.491690,17.350339,,no,"private, no emergency tag",no
+node,6489790935,Sree Balaji Hospital,78.482202,17.518524,,no,"private, no emergency tag",no
+node,6487654694,Sree Maruthi Nursing Home,78.508773,17.454963,,no,"private, no emergency tag",no
+node,6482123642,Sree Netralaya Eye Hospital and Laser Centre,78.540451,17.367636,,no,non-emergency: 'Eye',no
+node,538425761,Sree Priya Multi Speciality Hospital,78.446125,17.441541,no,no,"private, no emergency tag",no
+node,6487263499,Sree Raghavendra Hospital,78.445391,17.317896,,no,"private, no emergency tag",no
+node,6549328685,SREE ROYAL HOSPITAL,78.456212,17.463532,,no,"private, no emergency tag",no
+node,6549378688,SREE SREYAS HOSPITAL,78.529242,17.345890,,no,"private, no emergency tag",no
+node,6504269305,Sree Srinivasa ENT Care and Research Institute,78.451046,17.425145,,no,specialist: 'ENT',no
+node,6487635185,SRESHTA SRI KAMALA HOSPITALS,78.522030,17.368289,,no,"private, no emergency tag",no
+node,6548781242,Sri Aurobindo Nethralaya,78.396424,17.492619,,no,"private, no emergency tag",no
+node,6513396181,Sri Balaji Hospital,78.384866,17.401659,,no,"private, no emergency tag",no
+node,6811749163,Sri Balaji Nagar Nursing Home,78.557713,17.512371,,no,"private, no emergency tag",no
+node,2835226156,Sri Bhargavi Hospital,78.420872,17.451194,,no,"private, no emergency tag",no
+node,5608460083,Sri Devi Maternity & Nursing Home,78.516597,17.422786,,no,specialist: 'Maternity',no
+node,8763392113,Sri Dharani Multispeciality Hospital,78.601926,17.489785,,no,"private, no emergency tag",no
+node,6505593241,Sri Gayatri Hospital,78.531400,17.390090,,no,"private, no emergency tag",no
+node,6532277404,Sri JRD Hospital,78.535367,17.366553,,no,"private, no emergency tag",no
+node,6549210041,SRI KARA HOSPITAL,78.548463,17.344508,,no,"private, no emergency tag",no
+node,6308287072,Sri Krishna,78.484465,17.410387,,no,"private, no emergency tag",no
+node,6504077179,Sri Krishna Swathi Children's Hospital,78.530491,17.394608,,no,specialist: 'Child',no
+node,6811749120,Sri Lakshmi Hospital,78.430724,17.322252,,no,"private, no emergency tag",no
+node,6487102159,"SRI LAXMI MULTI SPECIALITY HOSPITAL, LAPROSCOPIC AND RESEARCH CENTRE",78.556909,17.376051,,no,"private, no emergency tag",no
+node,6531924300,Sri Mahalaxmi Eye Hospital,78.569949,17.336906,,no,non-emergency: 'Eye',no
+way,265632074,Sri Narmada Hospital,78.490533,17.413544,,no,"private, no emergency tag",no
+node,6811749160,Sri Nitya Hospital,78.556886,17.324086,,no,"private, no emergency tag",no
+node,6532106149,Sri Pallavi Hospital,78.308870,17.504608,,no,"private, no emergency tag",no
+node,6549158450,SRI RADHIKA MULTI SPECIALITY HOSPITAL,78.517380,17.320396,,no,"private, no emergency tag",no
+node,6537176722,Sri Raghavendra Hospital,78.539171,17.273845,,no,"private, no emergency tag",no
+node,10959100965,Sri rama clinic,78.572079,17.441099,,no,non-emergency: 'clinic',no
+node,6496837455,Sri Rama Krishna Hospital,78.494229,17.386347,,no,"private, no emergency tag",no
+node,6532378061,Sri Ramadevi Orthopaedic Hospital,78.568523,17.328613,,no,"private, no emergency tag",no
+way,872851196,Sri Rn ayurved,78.395331,17.527753,no,no,non-emergency: 'ayurved',no
+node,6532116388,Sri Rohini Hospital,78.512897,17.349509,,no,"private, no emergency tag",no
+node,6528604456,Sri Sai Balaji Hospital,78.562060,17.361706,,no,"private, no emergency tag",no
+node,6488599602,Sri Sai Kidney Centre,78.451466,17.435468,,no,"private, no emergency tag",no
+node,6537106287,Sri Sai Orthopaedic and Multi Speciality Hospital,78.522628,17.338960,,no,"private, no emergency tag",no
+node,6811749114,Sri Sai Rama Clinic,78.461754,17.445234,,no,non-emergency: 'Clinic',no
+node,6490143313,Sri Sai Srinivasa Speciality Hospitals Pvt. Ltd,78.492064,17.397934,,no,"private, no emergency tag",no
+node,6372428649,sri sai womens hospital,78.542568,17.370979,,no,"private, no emergency tag",no
+node,8151182017,Sri sanjeevini,78.513036,17.493969,,no,"private, no emergency tag",no
+node,6497611600,Sri Santosh Hospital,78.542599,17.435950,,no,"private, no emergency tag",no
+node,6549328982,SRI SIDDESHWARA HOSPITAL,78.521122,17.346624,,no,"private, no emergency tag",no
+node,6549292128,Sri Sri Holistic Hospitals,78.400546,17.488743,,no,"private, no emergency tag",no
+node,9903987802,sri sri holistic hospitals,78.388944,17.502042,,no,"private, no emergency tag",no
+way,355678288,Sri Sri Holistic Hospitals,78.389063,17.501940,,no,"private, no emergency tag",no
+node,5637353960,Sri Srinivasa Hospital,78.507861,17.350673,,no,"private, no emergency tag",no
+node,6490864509,Sri Srinivasa Nursing Home,78.544163,17.364687,,no,"private, no emergency tag",no
+node,8763260113,Sri Swastik Multispeciality Hospital,78.363805,17.538097,,no,"private, no emergency tag",no
+node,6487326328,Sri Tirumala Maternity and Nursing Home,78.516376,17.423239,,no,specialist: 'Maternity',no
+node,6562374170,Sri Venkateshwara Nursing Home - Narayanguda,78.488923,17.394470,,no,"private, no emergency tag",no
+node,6497577133,Sri Venkateswara Multi Speciality Hospital,78.516795,17.344651,,no,"private, no emergency tag",no
+node,513439517,Sri Vijaya Hospitals,78.448034,17.442279,,no,"private, no emergency tag",no
+node,6549189965,Sri Vijaya Hospitals,78.442231,17.389312,,no,"private, no emergency tag",no
+way,265627804,Sridevi Fertility Center,78.489400,17.410198,,no,non-emergency: 'Fertility',no
+node,6482139683,Sridhar Multi Speciality Hospital,78.508756,17.344919,,no,"private, no emergency tag",no
+node,6811749031,Srihitha Hospital,78.529654,17.367644,,no,"private, no emergency tag",no
+node,6811748994,Srija Hospital,78.324081,17.427924,,no,"private, no emergency tag",no
+way,741855446,Srikara  Robotics and Super Speciality Hospital,78.357441,17.495178,,no,"private, no emergency tag",no
+node,6811749088,Srikara Hospital,78.487501,17.531416,,no,"private, no emergency tag",no
+node,6549190771,SRIKARA HOSPITALS,78.348083,17.492136,,no,"private, no emergency tag",no
+way,356548444,SRIKARA HOSPITALS,78.506568,17.435243,,no,"private, no emergency tag",no
+node,6497360893,Srinivasa Hospital,78.539886,17.493832,,no,"private, no emergency tag",no
+node,7025820758,Srinivasa Hospital,78.394359,17.440695,,no,"private, no emergency tag",no
+node,6548879008,SRISHTI EYE CENTRE,78.457392,17.394949,,no,non-emergency: 'EYE',no
+node,6866161636,srisri holistic,78.388752,17.502900,,no,"private, no emergency tag",no
+node,6235740285,Sriven Hospital,78.387531,17.485891,,no,"private, no emergency tag",no
+node,6487116810,Srivision Super Speciality Eye Hospital,78.417323,17.434397,,no,non-emergency: 'Eye',no
+node,6487879316,Sriya Hospital,78.539475,17.475126,,no,"private, no emergency tag",no
+node,6822125026,SRU Facture & Plastic Surgery,78.399533,17.494238,,no,"private, no emergency tag",no
+node,8760982633,Srujana Hospitals,78.467024,17.505700,,no,"private, no emergency tag",no
+node,6811749174,St Joseph's Hospital,78.595344,17.274351,,no,"private, no emergency tag",no
+node,6503155785,St.Theresa's Hospitals,78.437772,17.451796,,no,"private, no emergency tag",no
+node,894082495,Star Hospital,78.445461,17.415691,,no,"private, no emergency tag",no
+node,6549206566,STERLING HOSPITALS PVT LTD,78.508657,17.470118,,no,"private, no emergency tag",no
+node,6496590575,Stopiles,78.406193,17.430108,,no,"private, no emergency tag",no
+node,6549420102,STORK HOME FERNANDEZ HOSPITAL,78.441287,17.407051,,no,"private, no emergency tag",no
+node,6485021712,Sudarshan Hospital,78.502108,17.414200,,no,"private, no emergency tag",no
+node,4703894689,SUDHA Hospital,78.601832,17.489929,,no,"private, no emergency tag",no
+node,6548910436,SUDHA HOSPITAL,78.538922,17.465781,,no,"private, no emergency tag",no
+node,6530741984,Suguna Sree Nursing Home,78.433550,17.542092,,no,"private, no emergency tag",no
+node,6811749130,Sujatha Hospital,78.430565,17.322310,,no,"private, no emergency tag",no
+node,6530722593,Sujatha Nursing Home,78.402478,17.495134,,no,"private, no emergency tag",no
+node,6487663429,Sulochana Eye Centre,78.477631,17.401944,,no,non-emergency: 'Eye',no
+node,6504154905,Sumana Hospital,78.409337,17.492003,,no,"private, no emergency tag",no
+node,6549439100,SUMITHRA HOSPITALS,78.559704,17.396024,,no,"private, no emergency tag",no
+node,6486047722,Sun City Nursing Home,78.396921,17.365203,,no,"private, no emergency tag",no
+node,6487685466,Sundari Maternity and General Hospital,78.513284,17.502885,,no,"private, no emergency tag",no
+node,6503195186,Sunita Children's Hospital,78.512130,17.350242,,no,specialist: 'Child',no
+node,6548866161,SUNLIFES HOSPITAL,78.596051,17.496286,,no,"private, no emergency tag",no
+node,6811749170,Sunray Hospital,78.381932,17.516030,,no,"private, no emergency tag",no
+node,6503288232,Sunrich Hospital,78.431724,17.449063,,no,"private, no emergency tag",no
+node,6537312813,Sunrise Hospitals,78.601719,17.327921,,no,"private, no emergency tag",no
+node,6488608462,Sunrise Superspeciality Children's Hospital,78.489095,17.393046,,no,specialist: 'Child',no
+way,357101267,Sunshine Heart Institute,78.486319,17.441653,,no,"private, no emergency tag",no
+way,361655217,Sunshine Hospital,78.486825,17.441174,,no,"private, no emergency tag",no
+way,357101676,Sunshine Hospitals Out Patient Care,78.486055,17.440589,,no,"private, no emergency tag",no
+way,690384774,Supraja Hospital,78.558330,17.376849,,no,"private, no emergency tag",no
+node,6505613357,Suraksha Childrens Hospital,78.532429,17.426132,,no,specialist: 'Child',no
+node,6811749127,Suraksha Women And Children Hospital,78.480475,17.517046,,no,specialist: 'Child',no
+node,6491365368,Surakshaka Multi Speciality Hospital,78.401702,17.493284,,no,"private, no emergency tag",no
+node,6133853785,Surekha Hospital,78.488523,17.536328,,no,"private, no emergency tag",no
+node,893195080,Surojini Devi Eye Hospital,78.444797,17.399036,,no,non-emergency: 'Eye',no
+node,5539039096,"Surya Hospital, Hyderabad",78.587170,17.405751,,no,"private, no emergency tag",no
+node,6487127620,Susheela Hospital,78.436580,17.435297,,no,"private, no emergency tag",no
+node,11098927505,Susheela Hospital,78.536596,17.393446,,no,"private, no emergency tag",no
+node,6563028513,Susheela Hospital - R.K Puram,78.549603,17.367805,,no,"private, no emergency tag",no
+node,6484947125,Sushma Nursing Home,78.402040,17.494399,,no,"private, no emergency tag",no
+node,6490016089,Susrutha Hospital,78.503286,17.373217,,no,"private, no emergency tag",no
+node,6528554861,SV Multispeciality Hospital,78.520110,17.321026,,no,"private, no emergency tag",no
+node,6530750454,SVS Hospitals,78.492808,17.389121,,no,"private, no emergency tag",no
+node,2208162453,Swapna Health Care,78.456738,17.429165,,no,"private, no emergency tag",no
+node,6537138789,Swapna Hospital Private Limited,78.531977,17.369713,,no,"private, no emergency tag",no
+node,6477295602,Swarup Eye Centre,78.450549,17.423284,,no,non-emergency: 'Eye',no
+way,356517417,Swarup Eye Centre,78.472070,17.395042,,no,non-emergency: 'Eye',no
+node,12289411655,Swasthya Dental Clinic,78.581129,17.366739,,no,non-emergency: 'Dental',no
+node,6513113356,Tadla Eye Hospital,78.405509,17.496182,,no,non-emergency: 'Eye',no
+node,6485236733,Tanvi Eye Center,78.511526,17.450056,,no,non-emergency: 'Eye',no
+node,5324874933,Tanvir Hospital,78.434016,17.429776,,no,"private, no emergency tag",no
+node,8759230773,Tapadia Diagnostics Centre,78.563662,17.401247,,no,non-emergency: 'Diagnostic',no
+node,2712662990,Tapadia Medical Centre's Eashwar Lakshmi Hospital,78.488857,17.411875,,no,"private, no emergency tag",no
+node,6496953497,Taraporewalla Nursing Home,78.513372,17.446550,,no,"private, no emergency tag",no
+node,2583708951,Tarnaka Flyover;TGSRTC Hospital,78.530679,17.425537,,no,"private, no emergency tag",no
+node,8763113701,Tesla Diagnostics,78.452511,17.495716,,no,non-emergency: 'Diagnostic',no
+node,6485002885,Thatha Hospital,78.562776,17.476977,,no,"private, no emergency tag",no
+node,6549162107,THE BIRTHPLACE,78.433091,17.424675,,no,"private, no emergency tag",no
+node,3943909643,The crescent hospital,78.445814,17.398519,,no,"private, no emergency tag",no
+node,6507570343,The Dental Venue Multi Speciality Hospital (unit of Dr.Gowd’s),78.504320,17.442279,,no,non-emergency: 'Dental',no
+node,6538849589,The Doctors Multi Speciality Hospital,78.527500,17.370774,,no,"private, no emergency tag",no
+node,6487115764,Thumbay Hospital New Life,78.490338,17.376873,,no,"private, no emergency tag",no
+node,6504150659,Tilaknagar ABHAYA-BBC HOSPITAL,78.509929,17.394133,,no,"private, no emergency tag",no
+node,6549145506,Times Hospital,78.441686,17.420571,,no,"private, no emergency tag",no
+node,7174077374,Tirumala Hospital,78.302209,17.513315,,no,"private, no emergency tag",no
+node,8007022925,Tirumala Nursing home,78.357473,17.499882,no,no,"private, no emergency tag",no
+node,7007970916,Titan eye plus,78.340253,17.494799,,no,non-emergency: 'eye',no
+node,6532274757,TKR's IKON Hospital,78.520931,17.369375,,no,"private, no emergency tag",no
+node,6811749082,Trichos Skin Care,78.400667,17.488937,,no,"private, no emergency tag",no
+node,8752914428,Tricolour Hospital,78.522643,17.393868,,no,"private, no emergency tag",no
+node,6537086759,Trident Hospital,78.384027,17.259954,,no,"private, no emergency tag",no
+node,10810253919,Trinity Hospital,78.599152,17.491376,,no,"private, no emergency tag",no
+node,8733354274,TRR General Hospital,78.265314,17.583880,,no,"private, no emergency tag",no
+node,6503669088,Tulasi Hospitals,78.570938,17.474883,,no,"private, no emergency tag",no
+node,8751713608,Uchvaas Hospital,78.422992,17.412113,,no,"private, no emergency tag",no
+node,6479934028,Udai Omni Hospital,78.472261,17.396913,,no,"private, no emergency tag",no
+node,6479941227,Udbhava Children's Hospital,78.401082,17.491126,,no,specialist: 'Child',no
+node,8763316074,"Udbhava Hospital ,Miyapur",78.357408,17.495123,,no,"private, no emergency tag",no
+node,6494411875,Unity Centre For Orthopaedics And Trauma,78.488992,17.396224,,no,"private, no emergency tag",no
+way,357179813,Urban health centre,78.565882,17.355504,,no,"private, no emergency tag",no
+node,6536842812,Usha Mohan Hospital,78.427566,17.364240,,no,"private, no emergency tag",no
+way,878105762,Usha Mullapudi Cardiac Centre,78.429146,17.520182,yes,no,specialist: 'Cardiac' [desk review 2026-12-23: name + OSM tags only],yes
+node,6484873593,V.M.R Hospital,78.397227,17.491893,,no,"private, no emergency tag",no
+node,6811749054,Vajra Hospitals,78.632292,17.417667,,no,"private, no emergency tag",no
+node,6561171891,Vamshi Hospital - Trimulgherry,78.507888,17.471139,,no,"private, no emergency tag",no
+node,4695632089,Vanaja Hospital,78.327577,17.492186,,no,"private, no emergency tag",no
+node,6486941192,Vanaja Hospitals,78.552934,17.477564,,no,"private, no emergency tag",no
+node,6505444434,Varsha Hospital,78.401659,17.494822,,no,"private, no emergency tag",no
+node,6505447806,Vasan Eye Care,78.563020,17.477667,,no,non-emergency: 'Eye',no
+node,4665371689,Vasan Eye Care Hospital,78.332226,17.495526,,no,non-emergency: 'Eye',no
+node,6477199878,Vasan Eye Care Hospital,78.522631,17.345542,,no,non-emergency: 'Eye',no
+node,6497172349,Vasan Healthcare,78.518987,17.369224,,no,"private, no emergency tag",no
+node,6480130350,Vasan Healthcare Private Limited,78.466220,17.444493,,no,"private, no emergency tag",no
+node,4436525395,"Vasan Healthcare Private Limited, Himayath Nagar",78.487571,17.400904,,no,"private, no emergency tag",no
+node,6494810755,"Vasan Healthcare Private Limited, Secunderabad",78.497866,17.440488,,no,"private, no emergency tag",no
+node,726165655,Vasavi ENT Hospital,78.464502,17.406810,,no,specialist: 'ENT',no
+node,6484770090,Vasavi Hospital,78.464393,17.406444,,no,"private, no emergency tag",no
+node,8759335242,Vasavi Hospital,78.544932,17.363229,,no,"private, no emergency tag",no
+node,6549343859,Vascular Care Center,78.458244,17.418301,,no,"private, no emergency tag",no
+node,6485889000,Vasu Hospital,78.419001,17.376004,,no,"private, no emergency tag",no
+way,357971577,Vasudeva Rao Clinic,78.526201,17.387038,,no,non-emergency: 'Clinic',no
+node,6811749133,Vasundhara Hospital,78.421673,17.473479,,no,"private, no emergency tag",no
+node,6485835298,Vasundhara Nursing Home,78.495130,17.422637,,no,"private, no emergency tag",no
+node,6494952509,Vatsalya Institute Of Pediatrics Hospital,78.450320,17.440586,,no,"private, no emergency tag",no
+node,3159027238,VCARE Hospitals,78.442565,17.438512,,no,"private, no emergency tag",no
+node,6490029456,Venkatesh Borgaonker Nursing Home,78.491159,17.390579,,no,"private, no emergency tag",no
+way,356240039,"VHeal ENT, ORTHO and Multispeciality Center",78.319749,17.495397,,no,specialist: 'ENT',no
+way,238284087,Victoria Zenana Maternity Hospital,78.474020,17.369487,,no,specialist: 'Maternity',no
+node,6482139577,Vignesh Nursing Home,78.397490,17.492527,,no,"private, no emergency tag",no
+node,6485645255,Vijay Marie Hospital,78.455966,17.407391,,no,"private, no emergency tag",no
+node,6237524890,Vijaya Diagnostic Centre,78.398760,17.494517,,no,non-emergency: 'Diagnostic',no
+node,7244480682,Vijaya Diagnostic Centre,78.438480,17.394626,,no,non-emergency: 'Diagnostic',no
+node,8759254022,"Vijaya Diagnostic Centre, Himayatnagar",78.479872,17.404151,,no,non-emergency: 'Diagnostic',no
+node,7246495528,Vijaya diagnostics,78.569899,17.336406,,no,non-emergency: 'diagnostic',no
+node,9870554869,Vijaya Diagnostics Center,78.585993,17.411301,,no,non-emergency: 'Diagnostic',no
+node,9369819271,vijaya diagonistics,78.561564,17.463249,,no,"private, no emergency tag",no
+way,413246550,Vijaya Health Care,78.498661,17.438863,,no,"private, no emergency tag",no
+node,6246261938,Vijaya Hospital,78.595147,17.481717,,no,"private, no emergency tag",no
+node,6562261140,Vijaya Hospital,78.346118,17.495333,,no,"private, no emergency tag",no
+node,6561351099,Vijaya Hospital - Ranga Reddy,78.533666,17.331672,,no,"private, no emergency tag",no
+node,6485880627,Vijaya Krishna Nursing Home,78.444467,17.452570,,no,"private, no emergency tag",no
+way,695655536,Vijaya Lakshmi Hospital,78.388931,17.265011,,no,"private, no emergency tag",no
+node,6485054528,Vijaya Nursing Home,78.325062,17.495673,,no,"private, no emergency tag",no
+node,6561169422,Vijaya Nursing Home - Vanasthalipuram,78.570662,17.334986,,no,"private, no emergency tag",no
+node,6549287021,VIJAYA SREE HOSPITAL,78.321311,17.495408,,no,"private, no emergency tag",no
+node,6811749014,Vijaylaxmi Maternity Hospital,78.457666,17.468492,,no,specialist: 'Maternity',no
+node,349267517,Vikram Hospitals,78.391665,17.440686,,no,"private, no emergency tag",no
+node,10139228459,Vinayaka Nethralaya Eye Hospital,78.426116,17.393298,,no,non-emergency: 'Eye',no
+node,6485763799,Vinciti Hospital,78.479849,17.476741,,no,"private, no emergency tag",no
+node,6212803089,VINN Hospital,78.456376,17.437974,,no,"private, no emergency tag",no
+way,116037991,Virinchi Hospitals,78.451497,17.408095,,no,"private, no emergency tag",no
+node,6495246032,Vishnu Hospital,78.320896,17.495456,,no,"private, no emergency tag",no
+node,6530758515,Vishwa Medi Care and Diagnostic Centre,78.489747,17.383690,,no,non-emergency: 'Diagnostic',no
+node,8751844086,Viswas Hospital,78.521850,17.340116,,no,"private, no emergency tag",no
+node,8386643937,VITAL'S Hospital,78.395168,17.507006,,no,"private, no emergency tag",no
+node,6485621541,Vivek Hospital,78.504485,17.359854,,no,"private, no emergency tag",no
+node,6494235890,Vivekananda Hospital,78.455349,17.431204,,no,"private, no emergency tag",no
+way,1408647364,Vivekananda Hospital,78.455552,17.431302,,no,"private, no emergency tag",no
+node,6549122751,Wellness Hospital,78.449979,17.435904,,no,"private, no emergency tag",no
+node,6567338346,Whitus Hospital (A Unit Of Sri Shikhara Hospitals India Pvt Ltd),78.542091,17.418640,,no,"private, no emergency tag",no
+way,356534891,WIN VISION EYE HOSPITAL,78.455085,17.434927,,no,non-emergency: 'EYE',no
+way,353782722,Woodlands Hospital,78.497823,17.393074,,no,"private, no emergency tag",no
+node,6503446084,Xenia Multi Speciality Hospital,78.571357,17.472701,,no,"private, no emergency tag",no
+node,8387157871,yashoda,78.511390,17.391491,,no,"private, no emergency tag",no
+way,1409986482,Yashoda Hospital,78.456939,17.424562,,no,"private, no emergency tag",no
+node,11770993380,Yashoda Hospitals,78.384176,17.462269,,no,"private, no emergency tag",no
+way,356439747,Yashoda Super Speciality Hospital - secunderabad,78.497145,17.441887,,no,"private, no emergency tag",no
+node,6811749070,ZOI Hospital,78.457335,17.427774,,no,"private, no emergency tag",no
+node,6549152212,ZOI HOSPITALS,78.428498,17.363293,,no,"private, no emergency tag",no
+node,10087214571,آئی کیئر حیدرآباد (سپر اسپیشلٹی آئی ہسپتال),78.497360,17.375969,,no,"private, no emergency tag",no
+way,357710826,انڈو یو ایس ہسپتال,78.500655,17.372617,,no,"private, no emergency tag",no
+way,357710710,حیدرآباد ملٹی اسپیشلیٹی ہسپتال,78.500565,17.371588,,no,"private, no emergency tag",no
+way,863515999,فیتھ اسپتال,78.494513,17.359140,,no,"private, no emergency tag",no
+way,281543243,مامدیپیڈی نگرجنہ ایریا اسپتال,78.498500,17.372574,,no,"private, no emergency tag",no
+way,849385520,ప్రకృతి చికిత్సాలయము,78.451676,17.444506,yes,no,nature-cure (naturopathy) centre (Telugu name) [desk review 2026-12-23: name + OSM tags only],yes

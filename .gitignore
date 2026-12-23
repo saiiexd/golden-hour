@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# data (regenerate with the pipeline)
+pipeline/data/
+web/public/data/
+
+# web
+web/node_modules/
+web/dist/
+
+# rendered films
+out/
+NOTES.private.md
